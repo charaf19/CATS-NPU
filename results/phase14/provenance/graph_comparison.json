@@ -1,0 +1,1046 @@
+{
+  "unique_hashes": {
+    "1/combined_257_10_128/model.xml": {
+      "xml": 3,
+      "binary": 1,
+      "normalized": 3
+    },
+    "1/combined_257_10_128/runtime.xml": {
+      "xml": 3,
+      "binary": 1,
+      "normalized": 1
+    },
+    "1/fp16_257_10_128/model.xml": {
+      "xml": 3,
+      "binary": 1,
+      "normalized": 3
+    },
+    "1/fp16_257_10_128/runtime.xml": {
+      "xml": 3,
+      "binary": 1,
+      "normalized": 1
+    },
+    "1/int32_257_10_128/model.xml": {
+      "xml": 3,
+      "binary": 1,
+      "normalized": 3
+    },
+    "1/int32_257_10_128/runtime.xml": {
+      "xml": 3,
+      "binary": 1,
+      "normalized": 1
+    },
+    "1/promotion_257_10_128/model.xml": {
+      "xml": 3,
+      "binary": 1,
+      "normalized": 3
+    },
+    "1/promotion_257_10_128/runtime.xml": {
+      "xml": 3,
+      "binary": 1,
+      "normalized": 1
+    },
+    "1/reshape_257_10_128/model.xml": {
+      "xml": 3,
+      "binary": 1,
+      "normalized": 3
+    },
+    "1/reshape_257_10_128/runtime.xml": {
+      "xml": 3,
+      "binary": 1,
+      "normalized": 1
+    },
+    "1/topk_257_10_128/model.xml": {
+      "xml": 3,
+      "binary": 1,
+      "normalized": 3
+    },
+    "1/topk_257_10_128/runtime.xml": {
+      "xml": 3,
+      "binary": 1,
+      "normalized": 1
+    },
+    "default/direct/model.xml": {
+      "xml": 1,
+      "binary": 1,
+      "normalized": 1
+    },
+    "default/direct/runtime.xml": {
+      "xml": 1,
+      "binary": 1,
+      "normalized": 1
+    },
+    "default/promote/model.xml": {
+      "xml": 3,
+      "binary": 1,
+      "normalized": 3
+    },
+    "default/promote/runtime.xml": {
+      "xml": 3,
+      "binary": 1,
+      "normalized": 1
+    },
+    "topk/direct/model.xml": {
+      "xml": 1,
+      "binary": 1,
+      "normalized": 1
+    },
+    "topk/direct/runtime.xml": {
+      "xml": 1,
+      "binary": 1,
+      "normalized": 1
+    },
+    "topk/promote/model.xml": {
+      "xml": 3,
+      "binary": 1,
+      "normalized": 3
+    },
+    "topk/promote/runtime.xml": {
+      "xml": 3,
+      "binary": 1,
+      "normalized": 1
+    }
+  },
+  "models": {
+    "1/combined_257_10_128/model.xml": {
+      "2026.4.1": {
+        "xml": "9c53dd376e2cb2ad6cc0fd9b8be8d983e865b84634cb93cda81a0f0adc661fa1",
+        "binary": "6a2fe0ea129d59425732da458d26b03449ea1556f1c0aa567179bfe187822a7a",
+        "normalized": "4d3c7af3a01a9e533b571cd6348b1b6e23ee3c929c63df2c5ab0ada06a430454",
+        "ops": [
+          "Parameter",
+          "Convert",
+          "Const",
+          "TopK",
+          "Const",
+          "Add",
+          "Const",
+          "Reshape",
+          "Reshape",
+          "Const",
+          "TopK",
+          "Const",
+          "Gather",
+          "Result",
+          "Result"
+        ]
+      },
+      "2026.3.1": {
+        "xml": "abfe95da32305eee3a596aa91fc674b2b24e285327e1c0ecce9be136b70415c6",
+        "binary": "6a2fe0ea129d59425732da458d26b03449ea1556f1c0aa567179bfe187822a7a",
+        "normalized": "8feeecf8b381a049630655593fc425d049e41a7581cd4ab98497bee049d8b1e7",
+        "ops": [
+          "Parameter",
+          "Convert",
+          "Const",
+          "TopK",
+          "Const",
+          "Add",
+          "Const",
+          "Reshape",
+          "Reshape",
+          "Const",
+          "TopK",
+          "Const",
+          "Gather",
+          "Result",
+          "Result"
+        ]
+      },
+      "2026.2.1": {
+        "xml": "e465f740c8bf46fa789aeea6e4d5dcf566609aa7b10a68de753bf79b60784055",
+        "binary": "6a2fe0ea129d59425732da458d26b03449ea1556f1c0aa567179bfe187822a7a",
+        "normalized": "c1bfed676a6e1f9628ca70fbf7ec3bc7debe13108158aff6425d9c60c95ff62e",
+        "ops": [
+          "Parameter",
+          "Convert",
+          "Const",
+          "TopK",
+          "Const",
+          "Add",
+          "Const",
+          "Reshape",
+          "Reshape",
+          "Const",
+          "TopK",
+          "Const",
+          "Gather",
+          "Result",
+          "Result"
+        ]
+      }
+    },
+    "1/combined_257_10_128/runtime.xml": {
+      "2026.4.1": {
+        "xml": "e944fe46bf36bc231356d18f7b0e0ccd7e6fa147001a00d9f19f46d3a6c409a5",
+        "binary": "2c34ce1df23b838c5abf2a7f6437cca3d3067ed509ff25f11df6b11b582b51eb",
+        "normalized": "28afeaf78dc0db36f7658dc6ca0691cb8959f4f6a8b55b65db95070b40051959",
+        "ops": [
+          "Parameter",
+          "Const",
+          "Const",
+          "Result",
+          "Result"
+        ]
+      },
+      "2026.3.1": {
+        "xml": "c04fba76d67141c6291befad47387c4f5a502bb05b03e5fc6ef400e012fda638",
+        "binary": "2c34ce1df23b838c5abf2a7f6437cca3d3067ed509ff25f11df6b11b582b51eb",
+        "normalized": "28afeaf78dc0db36f7658dc6ca0691cb8959f4f6a8b55b65db95070b40051959",
+        "ops": [
+          "Parameter",
+          "Const",
+          "Const",
+          "Result",
+          "Result"
+        ]
+      },
+      "2026.2.1": {
+        "xml": "e06c4d2aecce7dd535554807de067069fc28bda25427c29a0a496eb0b908de6c",
+        "binary": "2c34ce1df23b838c5abf2a7f6437cca3d3067ed509ff25f11df6b11b582b51eb",
+        "normalized": "28afeaf78dc0db36f7658dc6ca0691cb8959f4f6a8b55b65db95070b40051959",
+        "ops": [
+          "Parameter",
+          "Const",
+          "Const",
+          "Result",
+          "Result"
+        ]
+      }
+    },
+    "1/fp16_257_10_128/model.xml": {
+      "2026.4.1": {
+        "xml": "75eece20e31c5d651e86dc34258b357e6caaee957b4c6659ab6b9993f0ffccc2",
+        "binary": "6a2fe0ea129d59425732da458d26b03449ea1556f1c0aa567179bfe187822a7a",
+        "normalized": "025904963ac167943506deee5a7e8bc1d1ceee8a148fffa956701dbe6615c752",
+        "ops": [
+          "Parameter",
+          "Const",
+          "TopK",
+          "Const",
+          "Add",
+          "Const",
+          "Reshape",
+          "Reshape",
+          "Const",
+          "TopK",
+          "Const",
+          "Gather",
+          "Result",
+          "Result"
+        ]
+      },
+      "2026.3.1": {
+        "xml": "4c67846cf0b910536a8d6f33213a1a62f6e378e8bf52888bcaf616cf7b052a99",
+        "binary": "6a2fe0ea129d59425732da458d26b03449ea1556f1c0aa567179bfe187822a7a",
+        "normalized": "d0064e2f5204131085f5f58099308438ea8d7f39421626884d916153cf06511b",
+        "ops": [
+          "Parameter",
+          "Const",
+          "TopK",
+          "Const",
+          "Add",
+          "Const",
+          "Reshape",
+          "Reshape",
+          "Const",
+          "TopK",
+          "Const",
+          "Gather",
+          "Result",
+          "Result"
+        ]
+      },
+      "2026.2.1": {
+        "xml": "64d19dfc2b969ef83f8d7225db6099979bf6d3e4cf3e4557589ee1eb17109e18",
+        "binary": "6a2fe0ea129d59425732da458d26b03449ea1556f1c0aa567179bfe187822a7a",
+        "normalized": "8107c8fe83892b2956fe07dbab9eaa10dcc332d7fbd882c445f9c1c3cb3b3b0b",
+        "ops": [
+          "Parameter",
+          "Const",
+          "TopK",
+          "Const",
+          "Add",
+          "Const",
+          "Reshape",
+          "Reshape",
+          "Const",
+          "TopK",
+          "Const",
+          "Gather",
+          "Result",
+          "Result"
+        ]
+      }
+    },
+    "1/fp16_257_10_128/runtime.xml": {
+      "2026.4.1": {
+        "xml": "b89581e7b6904e39429cbecca90555d7d5686a1a36c17589d04cbc0d45912ff6",
+        "binary": "5dcc1b5872dd9ff1c234501f1fefda01f664164e1583c3e1bb3dbea47588ab31",
+        "normalized": "28bd75852d34c09e64cb2475db092fdc9b576040cdb670c0c67ab39a138682ff",
+        "ops": [
+          "Parameter",
+          "Const",
+          "Const",
+          "Result",
+          "Result"
+        ]
+      },
+      "2026.3.1": {
+        "xml": "d70899f828eb7b6464dcdd35431f332b5f08b0fe5bf17a1aa1bb9090b3dfd6db",
+        "binary": "5dcc1b5872dd9ff1c234501f1fefda01f664164e1583c3e1bb3dbea47588ab31",
+        "normalized": "28bd75852d34c09e64cb2475db092fdc9b576040cdb670c0c67ab39a138682ff",
+        "ops": [
+          "Parameter",
+          "Const",
+          "Const",
+          "Result",
+          "Result"
+        ]
+      },
+      "2026.2.1": {
+        "xml": "c31508099282601e6606f610ded1d31bd6ae94056f726f8aab004f979bb3d8af",
+        "binary": "5dcc1b5872dd9ff1c234501f1fefda01f664164e1583c3e1bb3dbea47588ab31",
+        "normalized": "28bd75852d34c09e64cb2475db092fdc9b576040cdb670c0c67ab39a138682ff",
+        "ops": [
+          "Parameter",
+          "Const",
+          "Const",
+          "Result",
+          "Result"
+        ]
+      }
+    },
+    "1/int32_257_10_128/model.xml": {
+      "2026.4.1": {
+        "xml": "688ce50d125a2924af2fed56a45ada5edd4a529d47b973e307783504b084d987",
+        "binary": "6a2fe0ea129d59425732da458d26b03449ea1556f1c0aa567179bfe187822a7a",
+        "normalized": "606d508899eeb0aae0fd315bddc5fdd32826e2f8c064df023121db7dd9d9128a",
+        "ops": [
+          "Parameter",
+          "Const",
+          "TopK",
+          "Const",
+          "Add",
+          "Const",
+          "Reshape",
+          "Reshape",
+          "Const",
+          "TopK",
+          "Const",
+          "Gather",
+          "Result",
+          "Result"
+        ]
+      },
+      "2026.3.1": {
+        "xml": "b2282911f3c7e384b5a1764825570ac230d09aab2574e765c95534f5e8fd0460",
+        "binary": "6a2fe0ea129d59425732da458d26b03449ea1556f1c0aa567179bfe187822a7a",
+        "normalized": "86f32f36d1088e31565938892688e917878ebb39b4db7486b93e308f4d778c44",
+        "ops": [
+          "Parameter",
+          "Const",
+          "TopK",
+          "Const",
+          "Add",
+          "Const",
+          "Reshape",
+          "Reshape",
+          "Const",
+          "TopK",
+          "Const",
+          "Gather",
+          "Result",
+          "Result"
+        ]
+      },
+      "2026.2.1": {
+        "xml": "de2fde945066117e592e788c8aa9817c43acbf08bf2d3b4c0c9509f8fc207cae",
+        "binary": "6a2fe0ea129d59425732da458d26b03449ea1556f1c0aa567179bfe187822a7a",
+        "normalized": "9dcf9c534aefb3419d5bab6ac7c4536668fbbbed6e15256fbe0bd7d9f8d648bd",
+        "ops": [
+          "Parameter",
+          "Const",
+          "TopK",
+          "Const",
+          "Add",
+          "Const",
+          "Reshape",
+          "Reshape",
+          "Const",
+          "TopK",
+          "Const",
+          "Gather",
+          "Result",
+          "Result"
+        ]
+      }
+    },
+    "1/int32_257_10_128/runtime.xml": {
+      "2026.4.1": {
+        "xml": "384b8b707d8c6e8bb02fcb85b86adc0cf3bda1886ce673f08d356a13cfd78ccb",
+        "binary": "2c34ce1df23b838c5abf2a7f6437cca3d3067ed509ff25f11df6b11b582b51eb",
+        "normalized": "fa06be40ad0b83eb0facdac9d107f1159eca1d123defc564fdd7c5a3f14f637f",
+        "ops": [
+          "Parameter",
+          "Const",
+          "Const",
+          "Result",
+          "Result"
+        ]
+      },
+      "2026.3.1": {
+        "xml": "225d6f99f77f9432c61e327f52157e955636fa15a7baecac00b847989a9fa03b",
+        "binary": "2c34ce1df23b838c5abf2a7f6437cca3d3067ed509ff25f11df6b11b582b51eb",
+        "normalized": "fa06be40ad0b83eb0facdac9d107f1159eca1d123defc564fdd7c5a3f14f637f",
+        "ops": [
+          "Parameter",
+          "Const",
+          "Const",
+          "Result",
+          "Result"
+        ]
+      },
+      "2026.2.1": {
+        "xml": "6f3f7725e400dd982a002af5dbf79fa042740600d9612542eec551afcc995f33",
+        "binary": "2c34ce1df23b838c5abf2a7f6437cca3d3067ed509ff25f11df6b11b582b51eb",
+        "normalized": "fa06be40ad0b83eb0facdac9d107f1159eca1d123defc564fdd7c5a3f14f637f",
+        "ops": [
+          "Parameter",
+          "Const",
+          "Const",
+          "Result",
+          "Result"
+        ]
+      }
+    },
+    "1/promotion_257_10_128/model.xml": {
+      "2026.4.1": {
+        "xml": "dc8e5dfb645e9eb0b86ce445a677c41719967148e2b33498a2b57176b3d8e7db",
+        "binary": "6a2fe0ea129d59425732da458d26b03449ea1556f1c0aa567179bfe187822a7a",
+        "normalized": "6ab0b3fd18e9fb287022e433bcc718f8a19ac90df58a76bc887baf812ea6bd7e",
+        "ops": [
+          "Parameter",
+          "Convert",
+          "Const",
+          "TopK",
+          "Const",
+          "Add",
+          "Const",
+          "Reshape",
+          "Reshape",
+          "Const",
+          "TopK",
+          "Const",
+          "Gather",
+          "Result",
+          "Result"
+        ]
+      },
+      "2026.3.1": {
+        "xml": "09deebebdfe3fad45ab354e8422dc59ee0a7775533d8dc8b46f10348e465e9c9",
+        "binary": "6a2fe0ea129d59425732da458d26b03449ea1556f1c0aa567179bfe187822a7a",
+        "normalized": "02d97011844543fab12bda136b70c10cbb78fc0c41fa6a149488cbfa39cb3d51",
+        "ops": [
+          "Parameter",
+          "Convert",
+          "Const",
+          "TopK",
+          "Const",
+          "Add",
+          "Const",
+          "Reshape",
+          "Reshape",
+          "Const",
+          "TopK",
+          "Const",
+          "Gather",
+          "Result",
+          "Result"
+        ]
+      },
+      "2026.2.1": {
+        "xml": "b71f2513f4c0a6a5d22c83d83825f5998154150dd35d17bca9a49ad46981ce97",
+        "binary": "6a2fe0ea129d59425732da458d26b03449ea1556f1c0aa567179bfe187822a7a",
+        "normalized": "97e1d0df0d0e1c5b30e3407daf82c543d8e7ef4c8905e8282b4886a59e9d2f23",
+        "ops": [
+          "Parameter",
+          "Convert",
+          "Const",
+          "TopK",
+          "Const",
+          "Add",
+          "Const",
+          "Reshape",
+          "Reshape",
+          "Const",
+          "TopK",
+          "Const",
+          "Gather",
+          "Result",
+          "Result"
+        ]
+      }
+    },
+    "1/promotion_257_10_128/runtime.xml": {
+      "2026.4.1": {
+        "xml": "06d420ea5a1b504b77c97b2640489182b8ff57164925ce795aacf0fe63aacae9",
+        "binary": "2c34ce1df23b838c5abf2a7f6437cca3d3067ed509ff25f11df6b11b582b51eb",
+        "normalized": "28afeaf78dc0db36f7658dc6ca0691cb8959f4f6a8b55b65db95070b40051959",
+        "ops": [
+          "Parameter",
+          "Const",
+          "Const",
+          "Result",
+          "Result"
+        ]
+      },
+      "2026.3.1": {
+        "xml": "d581602f91ced2a45d96a1e5191fec668bb972cc677c2a7cc2549dad47b79055",
+        "binary": "2c34ce1df23b838c5abf2a7f6437cca3d3067ed509ff25f11df6b11b582b51eb",
+        "normalized": "28afeaf78dc0db36f7658dc6ca0691cb8959f4f6a8b55b65db95070b40051959",
+        "ops": [
+          "Parameter",
+          "Const",
+          "Const",
+          "Result",
+          "Result"
+        ]
+      },
+      "2026.2.1": {
+        "xml": "a6d7cbf7136504e11b8273fe36cbe79d7f5d3b7643160d9d1a2e65a14f8c8ca8",
+        "binary": "2c34ce1df23b838c5abf2a7f6437cca3d3067ed509ff25f11df6b11b582b51eb",
+        "normalized": "28afeaf78dc0db36f7658dc6ca0691cb8959f4f6a8b55b65db95070b40051959",
+        "ops": [
+          "Parameter",
+          "Const",
+          "Const",
+          "Result",
+          "Result"
+        ]
+      }
+    },
+    "1/reshape_257_10_128/model.xml": {
+      "2026.4.1": {
+        "xml": "c3b3055f6d2f8633e90b955173f345ac1c7ca77cc1f6dd2c02a852221f3aad4c",
+        "binary": "6a2fe0ea129d59425732da458d26b03449ea1556f1c0aa567179bfe187822a7a",
+        "normalized": "8c545b22499a34e548a365ea648ac4c7796417b32476bce8929cb6a9051ce4a1",
+        "ops": [
+          "Parameter",
+          "Convert",
+          "Const",
+          "TopK",
+          "Const",
+          "Add",
+          "Const",
+          "Reshape",
+          "Reshape",
+          "Const",
+          "TopK",
+          "Const",
+          "Gather",
+          "Result",
+          "Result"
+        ]
+      },
+      "2026.3.1": {
+        "xml": "0e8ab4ba9e1ee0b3696b18f3c034f2971fa60dd6e92648501e83274540897b6d",
+        "binary": "6a2fe0ea129d59425732da458d26b03449ea1556f1c0aa567179bfe187822a7a",
+        "normalized": "f12786ff03fc5520bb8edf75ad3eff1e7814560cbb3b9cd9e6ec42521c6436a3",
+        "ops": [
+          "Parameter",
+          "Convert",
+          "Const",
+          "TopK",
+          "Const",
+          "Add",
+          "Const",
+          "Reshape",
+          "Reshape",
+          "Const",
+          "TopK",
+          "Const",
+          "Gather",
+          "Result",
+          "Result"
+        ]
+      },
+      "2026.2.1": {
+        "xml": "02397eb5250968ca6f29c730211392016ad0946042bd2e580b34aaf9f252f17a",
+        "binary": "6a2fe0ea129d59425732da458d26b03449ea1556f1c0aa567179bfe187822a7a",
+        "normalized": "cadcb7646b93849cc5a46a1c380543d66dade6dee1a62ea0917a3825845e3c1d",
+        "ops": [
+          "Parameter",
+          "Convert",
+          "Const",
+          "TopK",
+          "Const",
+          "Add",
+          "Const",
+          "Reshape",
+          "Reshape",
+          "Const",
+          "TopK",
+          "Const",
+          "Gather",
+          "Result",
+          "Result"
+        ]
+      }
+    },
+    "1/reshape_257_10_128/runtime.xml": {
+      "2026.4.1": {
+        "xml": "f4d0418889e272fefda114e443c96125d3622cbc728189c9fdbc25c82b71c152",
+        "binary": "2c34ce1df23b838c5abf2a7f6437cca3d3067ed509ff25f11df6b11b582b51eb",
+        "normalized": "28afeaf78dc0db36f7658dc6ca0691cb8959f4f6a8b55b65db95070b40051959",
+        "ops": [
+          "Parameter",
+          "Const",
+          "Const",
+          "Result",
+          "Result"
+        ]
+      },
+      "2026.3.1": {
+        "xml": "ed58759ee7788564299c1b5c00c2c85ec801782022a01873a65cf7048bee3467",
+        "binary": "2c34ce1df23b838c5abf2a7f6437cca3d3067ed509ff25f11df6b11b582b51eb",
+        "normalized": "28afeaf78dc0db36f7658dc6ca0691cb8959f4f6a8b55b65db95070b40051959",
+        "ops": [
+          "Parameter",
+          "Const",
+          "Const",
+          "Result",
+          "Result"
+        ]
+      },
+      "2026.2.1": {
+        "xml": "18d7ae60b2610aaf344e8c0623ba4e6245969e7313b0fc22bf02e539d929b793",
+        "binary": "2c34ce1df23b838c5abf2a7f6437cca3d3067ed509ff25f11df6b11b582b51eb",
+        "normalized": "28afeaf78dc0db36f7658dc6ca0691cb8959f4f6a8b55b65db95070b40051959",
+        "ops": [
+          "Parameter",
+          "Const",
+          "Const",
+          "Result",
+          "Result"
+        ]
+      }
+    },
+    "1/topk_257_10_128/model.xml": {
+      "2026.4.1": {
+        "xml": "344698fe0c0a87d573faaa5a0912b18f10da818196c84f92843891d672e7d5c8",
+        "binary": "6a2fe0ea129d59425732da458d26b03449ea1556f1c0aa567179bfe187822a7a",
+        "normalized": "e08657ffd7f891cd3fe174e82a22418b31b9f1680a263bf65160d00606542aed",
+        "ops": [
+          "Parameter",
+          "Convert",
+          "Const",
+          "TopK",
+          "Const",
+          "Add",
+          "Const",
+          "Reshape",
+          "Reshape",
+          "Const",
+          "TopK",
+          "Const",
+          "Gather",
+          "Result",
+          "Result"
+        ]
+      },
+      "2026.3.1": {
+        "xml": "cfb6d3bdb87aff8d159462c7e3218d838fe0a6f547a01ea16e6ef1567c3944a0",
+        "binary": "6a2fe0ea129d59425732da458d26b03449ea1556f1c0aa567179bfe187822a7a",
+        "normalized": "0d0dc138fcbb29bf3182119153fbb087476845448c12a462d6c3b419df1504ab",
+        "ops": [
+          "Parameter",
+          "Convert",
+          "Const",
+          "TopK",
+          "Const",
+          "Add",
+          "Const",
+          "Reshape",
+          "Reshape",
+          "Const",
+          "TopK",
+          "Const",
+          "Gather",
+          "Result",
+          "Result"
+        ]
+      },
+      "2026.2.1": {
+        "xml": "98d603727fb50215d67f33e5f45e007078582dfac29d412fa95a16cccb1fe37b",
+        "binary": "6a2fe0ea129d59425732da458d26b03449ea1556f1c0aa567179bfe187822a7a",
+        "normalized": "f406587ba3bfe4c2166a186af9417b46c8240b7df56e47bde5e70a480445f74e",
+        "ops": [
+          "Parameter",
+          "Convert",
+          "Const",
+          "TopK",
+          "Const",
+          "Add",
+          "Const",
+          "Reshape",
+          "Reshape",
+          "Const",
+          "TopK",
+          "Const",
+          "Gather",
+          "Result",
+          "Result"
+        ]
+      }
+    },
+    "1/topk_257_10_128/runtime.xml": {
+      "2026.4.1": {
+        "xml": "85259bd13e5d8d2b1ff04cf81e0f9a71986c351136628bac8e936875d5dcbc38",
+        "binary": "2c34ce1df23b838c5abf2a7f6437cca3d3067ed509ff25f11df6b11b582b51eb",
+        "normalized": "28afeaf78dc0db36f7658dc6ca0691cb8959f4f6a8b55b65db95070b40051959",
+        "ops": [
+          "Parameter",
+          "Const",
+          "Const",
+          "Result",
+          "Result"
+        ]
+      },
+      "2026.3.1": {
+        "xml": "d9f22354df0d86890699a377a7d0bf59bf936cefbaf964a8c71baa590f984811",
+        "binary": "2c34ce1df23b838c5abf2a7f6437cca3d3067ed509ff25f11df6b11b582b51eb",
+        "normalized": "28afeaf78dc0db36f7658dc6ca0691cb8959f4f6a8b55b65db95070b40051959",
+        "ops": [
+          "Parameter",
+          "Const",
+          "Const",
+          "Result",
+          "Result"
+        ]
+      },
+      "2026.2.1": {
+        "xml": "1b269ad33dfb461d0520eb312f3a378d0639647086068ecd255adb4d7a973ccc",
+        "binary": "2c34ce1df23b838c5abf2a7f6437cca3d3067ed509ff25f11df6b11b582b51eb",
+        "normalized": "28afeaf78dc0db36f7658dc6ca0691cb8959f4f6a8b55b65db95070b40051959",
+        "ops": [
+          "Parameter",
+          "Const",
+          "Const",
+          "Result",
+          "Result"
+        ]
+      }
+    },
+    "default/direct/model.xml": {
+      "2026.4.1": {
+        "xml": "54f97d64a84b47fcd85cc5325238e5e78c6ec5b9336805735ab1e69bc501ddd1",
+        "binary": "7c9fa136d4413fa6173637e883b6998d32e1d675f88cddff9dcbcf331820f4b8",
+        "normalized": "dec8afe5b0cabc4313b55d675790c1b0a5ac8962d8e57461ac15130d1f140d76",
+        "ops": [
+          "Parameter",
+          "Const",
+          "TopK",
+          "Result",
+          "Result"
+        ]
+      },
+      "2026.3.1": {
+        "xml": "54f97d64a84b47fcd85cc5325238e5e78c6ec5b9336805735ab1e69bc501ddd1",
+        "binary": "7c9fa136d4413fa6173637e883b6998d32e1d675f88cddff9dcbcf331820f4b8",
+        "normalized": "dec8afe5b0cabc4313b55d675790c1b0a5ac8962d8e57461ac15130d1f140d76",
+        "ops": [
+          "Parameter",
+          "Const",
+          "TopK",
+          "Result",
+          "Result"
+        ]
+      },
+      "2026.2.1": {
+        "xml": "54f97d64a84b47fcd85cc5325238e5e78c6ec5b9336805735ab1e69bc501ddd1",
+        "binary": "7c9fa136d4413fa6173637e883b6998d32e1d675f88cddff9dcbcf331820f4b8",
+        "normalized": "dec8afe5b0cabc4313b55d675790c1b0a5ac8962d8e57461ac15130d1f140d76",
+        "ops": [
+          "Parameter",
+          "Const",
+          "TopK",
+          "Result",
+          "Result"
+        ]
+      }
+    },
+    "default/direct/runtime.xml": {
+      "2026.4.1": {
+        "xml": "e75d7436ad5d028aab8cfda0afa7548776af976b0a8baf3e7a3424ee3c18de7b",
+        "binary": "6ddfb491066e5ac4452eacb053689c3ce61cd8838c0c0e94ab1db5d7c0bc0eb9",
+        "normalized": "40526c48fd9f2cebf940d55024771eaf3e240461ebac682469e081b560ba8d62",
+        "ops": [
+          "Parameter",
+          "Const",
+          "Const",
+          "Result",
+          "Result"
+        ]
+      },
+      "2026.3.1": {
+        "xml": "e75d7436ad5d028aab8cfda0afa7548776af976b0a8baf3e7a3424ee3c18de7b",
+        "binary": "6ddfb491066e5ac4452eacb053689c3ce61cd8838c0c0e94ab1db5d7c0bc0eb9",
+        "normalized": "40526c48fd9f2cebf940d55024771eaf3e240461ebac682469e081b560ba8d62",
+        "ops": [
+          "Parameter",
+          "Const",
+          "Const",
+          "Result",
+          "Result"
+        ]
+      },
+      "2026.2.1": {
+        "xml": "e75d7436ad5d028aab8cfda0afa7548776af976b0a8baf3e7a3424ee3c18de7b",
+        "binary": "6ddfb491066e5ac4452eacb053689c3ce61cd8838c0c0e94ab1db5d7c0bc0eb9",
+        "normalized": "40526c48fd9f2cebf940d55024771eaf3e240461ebac682469e081b560ba8d62",
+        "ops": [
+          "Parameter",
+          "Const",
+          "Const",
+          "Result",
+          "Result"
+        ]
+      }
+    },
+    "default/promote/model.xml": {
+      "2026.4.1": {
+        "xml": "714975d283fe21481e518f9bce1c8d17440c7c7d9b6b5f97950d013c28cb234f",
+        "binary": "7c9fa136d4413fa6173637e883b6998d32e1d675f88cddff9dcbcf331820f4b8",
+        "normalized": "2bce96a3e4043eb4a46840d8a477f3271397d604bef76224c756c20f4c1bf050",
+        "ops": [
+          "Parameter",
+          "Convert",
+          "Const",
+          "TopK",
+          "Result",
+          "Result"
+        ]
+      },
+      "2026.3.1": {
+        "xml": "801b0acc6b06be7a709722755c353e1d22482eeef536efde73d7fa3a633e48dc",
+        "binary": "7c9fa136d4413fa6173637e883b6998d32e1d675f88cddff9dcbcf331820f4b8",
+        "normalized": "611c5da81ff04dd20370b03babccbdc186f2be2ee4ef9e9c10591e7376ab743c",
+        "ops": [
+          "Parameter",
+          "Convert",
+          "Const",
+          "TopK",
+          "Result",
+          "Result"
+        ]
+      },
+      "2026.2.1": {
+        "xml": "e74bf242032379c2d21b5f380b058a05b142bcf191239568e5f7981043146f5d",
+        "binary": "7c9fa136d4413fa6173637e883b6998d32e1d675f88cddff9dcbcf331820f4b8",
+        "normalized": "c6a2efbfb6ae9bf015cdc02f427b4c242e24110461103108c78c1a1774dfc6bc",
+        "ops": [
+          "Parameter",
+          "Convert",
+          "Const",
+          "TopK",
+          "Result",
+          "Result"
+        ]
+      }
+    },
+    "default/promote/runtime.xml": {
+      "2026.4.1": {
+        "xml": "1e0104600c540eef5efa0f42852f5bb53a69543dca50e8e0cdb63c48e61a58f8",
+        "binary": "a0e376a45dab587588248be1735a34b4b9804fc280cd1e8c4a609fc71c2a67d0",
+        "normalized": "1dd6447c5dd3217ba6e43395670c3fef2737491259d61b0720778c367b7c1d77",
+        "ops": [
+          "Parameter",
+          "Const",
+          "Const",
+          "Result",
+          "Result"
+        ]
+      },
+      "2026.3.1": {
+        "xml": "3c0aedd66f2fe4033a7a1b3751356e794885b8fad5587dda26974dccecf94dd8",
+        "binary": "a0e376a45dab587588248be1735a34b4b9804fc280cd1e8c4a609fc71c2a67d0",
+        "normalized": "1dd6447c5dd3217ba6e43395670c3fef2737491259d61b0720778c367b7c1d77",
+        "ops": [
+          "Parameter",
+          "Const",
+          "Const",
+          "Result",
+          "Result"
+        ]
+      },
+      "2026.2.1": {
+        "xml": "55b9ef5599232373571a345e68d3015c21a1b93667fb3904cc17ecf7674c1fff",
+        "binary": "a0e376a45dab587588248be1735a34b4b9804fc280cd1e8c4a609fc71c2a67d0",
+        "normalized": "1dd6447c5dd3217ba6e43395670c3fef2737491259d61b0720778c367b7c1d77",
+        "ops": [
+          "Parameter",
+          "Const",
+          "Const",
+          "Result",
+          "Result"
+        ]
+      }
+    },
+    "topk/direct/model.xml": {
+      "2026.4.1": {
+        "xml": "54f97d64a84b47fcd85cc5325238e5e78c6ec5b9336805735ab1e69bc501ddd1",
+        "binary": "7c9fa136d4413fa6173637e883b6998d32e1d675f88cddff9dcbcf331820f4b8",
+        "normalized": "dec8afe5b0cabc4313b55d675790c1b0a5ac8962d8e57461ac15130d1f140d76",
+        "ops": [
+          "Parameter",
+          "Const",
+          "TopK",
+          "Result",
+          "Result"
+        ]
+      },
+      "2026.3.1": {
+        "xml": "54f97d64a84b47fcd85cc5325238e5e78c6ec5b9336805735ab1e69bc501ddd1",
+        "binary": "7c9fa136d4413fa6173637e883b6998d32e1d675f88cddff9dcbcf331820f4b8",
+        "normalized": "dec8afe5b0cabc4313b55d675790c1b0a5ac8962d8e57461ac15130d1f140d76",
+        "ops": [
+          "Parameter",
+          "Const",
+          "TopK",
+          "Result",
+          "Result"
+        ]
+      },
+      "2026.2.1": {
+        "xml": "54f97d64a84b47fcd85cc5325238e5e78c6ec5b9336805735ab1e69bc501ddd1",
+        "binary": "7c9fa136d4413fa6173637e883b6998d32e1d675f88cddff9dcbcf331820f4b8",
+        "normalized": "dec8afe5b0cabc4313b55d675790c1b0a5ac8962d8e57461ac15130d1f140d76",
+        "ops": [
+          "Parameter",
+          "Const",
+          "TopK",
+          "Result",
+          "Result"
+        ]
+      }
+    },
+    "topk/direct/runtime.xml": {
+      "2026.4.1": {
+        "xml": "e75d7436ad5d028aab8cfda0afa7548776af976b0a8baf3e7a3424ee3c18de7b",
+        "binary": "6ddfb491066e5ac4452eacb053689c3ce61cd8838c0c0e94ab1db5d7c0bc0eb9",
+        "normalized": "40526c48fd9f2cebf940d55024771eaf3e240461ebac682469e081b560ba8d62",
+        "ops": [
+          "Parameter",
+          "Const",
+          "Const",
+          "Result",
+          "Result"
+        ]
+      },
+      "2026.3.1": {
+        "xml": "e75d7436ad5d028aab8cfda0afa7548776af976b0a8baf3e7a3424ee3c18de7b",
+        "binary": "6ddfb491066e5ac4452eacb053689c3ce61cd8838c0c0e94ab1db5d7c0bc0eb9",
+        "normalized": "40526c48fd9f2cebf940d55024771eaf3e240461ebac682469e081b560ba8d62",
+        "ops": [
+          "Parameter",
+          "Const",
+          "Const",
+          "Result",
+          "Result"
+        ]
+      },
+      "2026.2.1": {
+        "xml": "e75d7436ad5d028aab8cfda0afa7548776af976b0a8baf3e7a3424ee3c18de7b",
+        "binary": "6ddfb491066e5ac4452eacb053689c3ce61cd8838c0c0e94ab1db5d7c0bc0eb9",
+        "normalized": "40526c48fd9f2cebf940d55024771eaf3e240461ebac682469e081b560ba8d62",
+        "ops": [
+          "Parameter",
+          "Const",
+          "Const",
+          "Result",
+          "Result"
+        ]
+      }
+    },
+    "topk/promote/model.xml": {
+      "2026.4.1": {
+        "xml": "714975d283fe21481e518f9bce1c8d17440c7c7d9b6b5f97950d013c28cb234f",
+        "binary": "7c9fa136d4413fa6173637e883b6998d32e1d675f88cddff9dcbcf331820f4b8",
+        "normalized": "2bce96a3e4043eb4a46840d8a477f3271397d604bef76224c756c20f4c1bf050",
+        "ops": [
+          "Parameter",
+          "Convert",
+          "Const",
+          "TopK",
+          "Result",
+          "Result"
+        ]
+      },
+      "2026.3.1": {
+        "xml": "801b0acc6b06be7a709722755c353e1d22482eeef536efde73d7fa3a633e48dc",
+        "binary": "7c9fa136d4413fa6173637e883b6998d32e1d675f88cddff9dcbcf331820f4b8",
+        "normalized": "611c5da81ff04dd20370b03babccbdc186f2be2ee4ef9e9c10591e7376ab743c",
+        "ops": [
+          "Parameter",
+          "Convert",
+          "Const",
+          "TopK",
+          "Result",
+          "Result"
+        ]
+      },
+      "2026.2.1": {
+        "xml": "e74bf242032379c2d21b5f380b058a05b142bcf191239568e5f7981043146f5d",
+        "binary": "7c9fa136d4413fa6173637e883b6998d32e1d675f88cddff9dcbcf331820f4b8",
+        "normalized": "c6a2efbfb6ae9bf015cdc02f427b4c242e24110461103108c78c1a1774dfc6bc",
+        "ops": [
+          "Parameter",
+          "Convert",
+          "Const",
+          "TopK",
+          "Result",
+          "Result"
+        ]
+      }
+    },
+    "topk/promote/runtime.xml": {
+      "2026.4.1": {
+        "xml": "1e0104600c540eef5efa0f42852f5bb53a69543dca50e8e0cdb63c48e61a58f8",
+        "binary": "a0e376a45dab587588248be1735a34b4b9804fc280cd1e8c4a609fc71c2a67d0",
+        "normalized": "1dd6447c5dd3217ba6e43395670c3fef2737491259d61b0720778c367b7c1d77",
+        "ops": [
+          "Parameter",
+          "Const",
+          "Const",
+          "Result",
+          "Result"
+        ]
+      },
+      "2026.3.1": {
+        "xml": "3c0aedd66f2fe4033a7a1b3751356e794885b8fad5587dda26974dccecf94dd8",
+        "binary": "a0e376a45dab587588248be1735a34b4b9804fc280cd1e8c4a609fc71c2a67d0",
+        "normalized": "1dd6447c5dd3217ba6e43395670c3fef2737491259d61b0720778c367b7c1d77",
+        "ops": [
+          "Parameter",
+          "Const",
+          "Const",
+          "Result",
+          "Result"
+        ]
+      },
+      "2026.2.1": {
+        "xml": "55b9ef5599232373571a345e68d3015c21a1b93667fb3904cc17ecf7674c1fff",
+        "binary": "a0e376a45dab587588248be1735a34b4b9804fc280cd1e8c4a609fc71c2a67d0",
+        "normalized": "1dd6447c5dd3217ba6e43395670c3fef2737491259d61b0720778c367b7c1d77",
+        "ops": [
+          "Parameter",
+          "Const",
+          "Const",
+          "Result",
+          "Result"
+        ]
+      }
+    }
+  }
+}

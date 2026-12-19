@@ -1,0 +1,194 @@
+[
+  {
+    "version": "2026.4.1",
+    "mode": "default",
+    "kind": "direct",
+    "ids_changed": 0,
+    "value_bits_changed": 0,
+    "value_numeric_changed": 0,
+    "edge_30719": {
+      "pair_bits": [
+        33792,
+        33791
+      ],
+      "id": 1,
+      "value": -0.0
+    }
+  },
+  {
+    "version": "2026.3.1",
+    "mode": "default",
+    "kind": "direct",
+    "ids_changed": 0,
+    "value_bits_changed": 2046,
+    "value_numeric_changed": 2046,
+    "edge_30719": {
+      "pair_bits": [
+        33792,
+        33791
+      ],
+      "id": 1,
+      "value": -6.097555160522461e-05
+    }
+  },
+  {
+    "version": "2026.2.1",
+    "mode": "default",
+    "kind": "direct",
+    "ids_changed": 0,
+    "value_bits_changed": 2046,
+    "value_numeric_changed": 2046,
+    "edge_30719": {
+      "pair_bits": [
+        33792,
+        33791
+      ],
+      "id": 1,
+      "value": -6.097555160522461e-05
+    }
+  },
+  {
+    "version": "2026.4.1",
+    "mode": "default",
+    "kind": "promote",
+    "ids_changed": 0,
+    "value_bits_changed": 0,
+    "value_numeric_changed": 0,
+    "edge_30719": {
+      "pair_bits": [
+        33792,
+        33791
+      ],
+      "id": 1,
+      "value": -0.0
+    }
+  },
+  {
+    "version": "2026.3.1",
+    "mode": "default",
+    "kind": "promote",
+    "ids_changed": 0,
+    "value_bits_changed": 2046,
+    "value_numeric_changed": 2046,
+    "edge_30719": {
+      "pair_bits": [
+        33792,
+        33791
+      ],
+      "id": 1,
+      "value": -6.097555160522461e-05
+    }
+  },
+  {
+    "version": "2026.2.1",
+    "mode": "default",
+    "kind": "promote",
+    "ids_changed": 0,
+    "value_bits_changed": 2046,
+    "value_numeric_changed": 2046,
+    "edge_30719": {
+      "pair_bits": [
+        33792,
+        33791
+      ],
+      "id": 1,
+      "value": -6.097555160522461e-05
+    }
+  },
+  {
+    "version": "2026.4.1",
+    "mode": "topk",
+    "kind": "direct",
+    "ids_changed": 0,
+    "value_bits_changed": 0,
+    "value_numeric_changed": 0,
+    "edge_30719": {
+      "pair_bits": [
+        33792,
+        33791
+      ],
+      "id": 1,
+      "value": -0.0
+    }
+  },
+  {
+    "version": "2026.3.1",
+    "mode": "topk",
+    "kind": "direct",
+    "ids_changed": 0,
+    "value_bits_changed": 2046,
+    "value_numeric_changed": 2046,
+    "edge_30719": {
+      "pair_bits": [
+        33792,
+        33791
+      ],
+      "id": 1,
+      "value": -6.097555160522461e-05
+    }
+  },
+  {
+    "version": "2026.2.1",
+    "mode": "topk",
+    "kind": "direct",
+    "ids_changed": 0,
+    "value_bits_changed": 2046,
+    "value_numeric_changed": 2046,
+    "edge_30719": {
+      "pair_bits": [
+        33792,
+        33791
+      ],
+      "id": 1,
+      "value": -6.097555160522461e-05
+    }
+  },
+  {
+    "version": "2026.4.1",
+    "mode": "topk",
+    "kind": "promote",
+    "ids_changed": 0,
+    "value_bits_changed": 0,
+    "value_numeric_changed": 0,
+    "edge_30719": {
+      "pair_bits": [
+        33792,
+        33791
+      ],
+      "id": 1,
+      "value": -6.097555160522461e-05
+    }
+  },
+  {
+    "version": "2026.3.1",
+    "mode": "topk",
+    "kind": "promote",
+    "ids_changed": 0,
+    "value_bits_changed": 0,
+    "value_numeric_changed": 0,
+    "edge_30719": {
+      "pair_bits": [
+        33792,
+        33791
+      ],
+      "id": 1,
+      "value": -6.097555160522461e-05
+    }
+  },
+  {
+    "version": "2026.2.1",
+    "mode": "topk",
+    "kind": "promote",
+    "ids_changed": 0,
+    "value_bits_changed": 0,
+    "value_numeric_changed": 0,
+    "edge_30719": {
+      "pair_bits": [
+        33792,
+        33791
+      ],
+      "id": 1,
+      "value": -6.097555160522461e-05
+    }
+  }
+]
