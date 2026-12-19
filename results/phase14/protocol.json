@@ -1,0 +1,705 @@
+{
+  "versions": [
+    "2026.4.1",
+    "2026.3.1",
+    "2026.2.1"
+  ],
+  "inputs": [
+    {
+      "id": "positive_subnormal_W128_K1",
+      "family": "positive_subnormal",
+      "n": 257,
+      "k": 1,
+      "w": 128,
+      "seed": 130000,
+      "path": "results/phase13/inputs/positive_subnormal_W128_K1.npy",
+      "sha256": "83f5d652379e620cb2036d2148d0fe19f2aa8c9ff9f32a7f2d4b6d6050ab7b9e"
+    },
+    {
+      "id": "negative_subnormal_W128_K1",
+      "family": "negative_subnormal",
+      "n": 255,
+      "k": 1,
+      "w": 128,
+      "seed": 130001,
+      "path": "results/phase13/inputs/negative_subnormal_W128_K1.npy",
+      "sha256": "86199617c84342931abe87d9c808dd5849177043f8f46bbd276f903da64170d2"
+    },
+    {
+      "id": "normal_neighbors_W128_K1",
+      "family": "normal_neighbors",
+      "n": 257,
+      "k": 1,
+      "w": 128,
+      "seed": 130002,
+      "path": "results/phase13/inputs/normal_neighbors_W128_K1.npy",
+      "sha256": "3dee39aa4a16092b6ef927f5b2889df6f225e1c52e8486d1ada3d6b5ef177d7e"
+    },
+    {
+      "id": "mixed_ties_extremes_W128_K1",
+      "family": "mixed_ties_extremes",
+      "n": 129,
+      "k": 1,
+      "w": 128,
+      "seed": 130003,
+      "path": "results/phase13/inputs/mixed_ties_extremes_W128_K1.npy",
+      "sha256": "49d21ad83fd468e58a6c76947eece7333181d815b8aec2266d364aa62dff8c1f"
+    },
+    {
+      "id": "signed_zero_W128_K1",
+      "family": "signed_zero",
+      "n": 129,
+      "k": 1,
+      "w": 128,
+      "seed": 130004,
+      "path": "results/phase13/inputs/signed_zero_W128_K1.npy",
+      "sha256": "eae11ce54e3a6337756dd0111f0b6fa75317bff9bbd717f2e74ed79c9a87cebc"
+    },
+    {
+      "id": "cross_tile_boundary_W128_K1",
+      "family": "cross_tile_boundary",
+      "n": 257,
+      "k": 1,
+      "w": 128,
+      "seed": 130005,
+      "path": "results/phase13/inputs/cross_tile_boundary_W128_K1.npy",
+      "sha256": "37ccd6c18a5d45354d8146570b418862f673bf20bd0f9a43f68c67e9c935d249"
+    },
+    {
+      "id": "positive_subnormal_W128_K10",
+      "family": "positive_subnormal",
+      "n": 257,
+      "k": 10,
+      "w": 128,
+      "seed": 130006,
+      "path": "results/phase13/inputs/positive_subnormal_W128_K10.npy",
+      "sha256": "268bd2853cfe33f3e4e200f6a42d5fc832eb6351245373150bce0df36a51ba30"
+    },
+    {
+      "id": "negative_subnormal_W128_K10",
+      "family": "negative_subnormal",
+      "n": 255,
+      "k": 10,
+      "w": 128,
+      "seed": 130007,
+      "path": "results/phase13/inputs/negative_subnormal_W128_K10.npy",
+      "sha256": "f260177cdca3580295742ce0229857598e185708e6604430db60e59251f4e3cd"
+    },
+    {
+      "id": "normal_neighbors_W128_K10",
+      "family": "normal_neighbors",
+      "n": 257,
+      "k": 10,
+      "w": 128,
+      "seed": 130008,
+      "path": "results/phase13/inputs/normal_neighbors_W128_K10.npy",
+      "sha256": "c872a0644327a4f29c3270e79dbb25984ec3b4284286925fa6cf1a00476889dd"
+    },
+    {
+      "id": "mixed_ties_extremes_W128_K10",
+      "family": "mixed_ties_extremes",
+      "n": 129,
+      "k": 10,
+      "w": 128,
+      "seed": 130009,
+      "path": "results/phase13/inputs/mixed_ties_extremes_W128_K10.npy",
+      "sha256": "72707d344d9542fddc567a4f8a168918bd8376ad767832ed328a1ad587aff397"
+    },
+    {
+      "id": "signed_zero_W128_K10",
+      "family": "signed_zero",
+      "n": 129,
+      "k": 10,
+      "w": 128,
+      "seed": 130010,
+      "path": "results/phase13/inputs/signed_zero_W128_K10.npy",
+      "sha256": "2e071ef3834b0ed7346f5dffd6425e4027725b6ded8ed9777d9d90bd1dfa3493"
+    },
+    {
+      "id": "cross_tile_boundary_W128_K10",
+      "family": "cross_tile_boundary",
+      "n": 257,
+      "k": 10,
+      "w": 128,
+      "seed": 130011,
+      "path": "results/phase13/inputs/cross_tile_boundary_W128_K10.npy",
+      "sha256": "42d75bfef127dbc23dc8d00f120a1fbe83f8d31426ccaf0e85405d467dab880d"
+    },
+    {
+      "id": "positive_subnormal_W128_K100",
+      "family": "positive_subnormal",
+      "n": 257,
+      "k": 100,
+      "w": 128,
+      "seed": 130012,
+      "path": "results/phase13/inputs/positive_subnormal_W128_K100.npy",
+      "sha256": "0208e97636c6d183876fb8809b8db9bebc0abb26c4d5ab6ccfb582fc969bfef1"
+    },
+    {
+      "id": "negative_subnormal_W128_K100",
+      "family": "negative_subnormal",
+      "n": 255,
+      "k": 100,
+      "w": 128,
+      "seed": 130013,
+      "path": "results/phase13/inputs/negative_subnormal_W128_K100.npy",
+      "sha256": "218c94071648826d0fb60b09630e9ade3a791d485c9aad522ef9f6a925513a57"
+    },
+    {
+      "id": "normal_neighbors_W128_K100",
+      "family": "normal_neighbors",
+      "n": 257,
+      "k": 100,
+      "w": 128,
+      "seed": 130014,
+      "path": "results/phase13/inputs/normal_neighbors_W128_K100.npy",
+      "sha256": "a65407d473f9aa86fe9312650df7ae5b12543c5882d59c4eca808c23831f4e34"
+    },
+    {
+      "id": "mixed_ties_extremes_W128_K100",
+      "family": "mixed_ties_extremes",
+      "n": 129,
+      "k": 100,
+      "w": 128,
+      "seed": 130015,
+      "path": "results/phase13/inputs/mixed_ties_extremes_W128_K100.npy",
+      "sha256": "f70a73db34c2198df912c629a6dc02ef7bab42176f105263ff5d437041f61229"
+    },
+    {
+      "id": "signed_zero_W128_K100",
+      "family": "signed_zero",
+      "n": 129,
+      "k": 100,
+      "w": 128,
+      "seed": 130016,
+      "path": "results/phase13/inputs/signed_zero_W128_K100.npy",
+      "sha256": "3c1023b982141a004fb1063a9841798bb49a6fbb07fddeb8fb1de7e9fe167916"
+    },
+    {
+      "id": "cross_tile_boundary_W128_K100",
+      "family": "cross_tile_boundary",
+      "n": 257,
+      "k": 100,
+      "w": 128,
+      "seed": 130017,
+      "path": "results/phase13/inputs/cross_tile_boundary_W128_K100.npy",
+      "sha256": "96bd3fac2e3e8f32271f19933ba76946a9bcbc28e95ea505894d76e2432fb339"
+    },
+    {
+      "id": "positive_subnormal_W256_K1",
+      "family": "positive_subnormal",
+      "n": 513,
+      "k": 1,
+      "w": 256,
+      "seed": 130018,
+      "path": "results/phase13/inputs/positive_subnormal_W256_K1.npy",
+      "sha256": "170654d093d14d37349961587b3ecc786edcd1e0b75dcd107132f8a194be6cc1"
+    },
+    {
+      "id": "negative_subnormal_W256_K1",
+      "family": "negative_subnormal",
+      "n": 511,
+      "k": 1,
+      "w": 256,
+      "seed": 130019,
+      "path": "results/phase13/inputs/negative_subnormal_W256_K1.npy",
+      "sha256": "cab2ed44d18f36cfd8bb3d879222933e5feb3216232911c25dba8bf9a5b25709"
+    },
+    {
+      "id": "normal_neighbors_W256_K1",
+      "family": "normal_neighbors",
+      "n": 513,
+      "k": 1,
+      "w": 256,
+      "seed": 130020,
+      "path": "results/phase13/inputs/normal_neighbors_W256_K1.npy",
+      "sha256": "ac8c47cfefd47a76b46f7d5dc9783cc96d7153cd0c21f92c712fd141f1d599a0"
+    },
+    {
+      "id": "mixed_ties_extremes_W256_K1",
+      "family": "mixed_ties_extremes",
+      "n": 257,
+      "k": 1,
+      "w": 256,
+      "seed": 130021,
+      "path": "results/phase13/inputs/mixed_ties_extremes_W256_K1.npy",
+      "sha256": "ff25bbe4e74556567573c49b4f9d9ea03f942eeac60983f9ec5c57fc2624bee9"
+    },
+    {
+      "id": "signed_zero_W256_K1",
+      "family": "signed_zero",
+      "n": 257,
+      "k": 1,
+      "w": 256,
+      "seed": 130022,
+      "path": "results/phase13/inputs/signed_zero_W256_K1.npy",
+      "sha256": "ebbc8dd2561e5d1d26a8e37a835c914f3f6f5242d34a1c2cb70ce4296b2c8e09"
+    },
+    {
+      "id": "cross_tile_boundary_W256_K1",
+      "family": "cross_tile_boundary",
+      "n": 513,
+      "k": 1,
+      "w": 256,
+      "seed": 130023,
+      "path": "results/phase13/inputs/cross_tile_boundary_W256_K1.npy",
+      "sha256": "93abf7f5e390b2b7255c9b2356a705e417ee681d898d80149a7f527d62e94123"
+    },
+    {
+      "id": "positive_subnormal_W256_K10",
+      "family": "positive_subnormal",
+      "n": 513,
+      "k": 10,
+      "w": 256,
+      "seed": 130024,
+      "path": "results/phase13/inputs/positive_subnormal_W256_K10.npy",
+      "sha256": "2c3313b0f7ce6512b6f063518c9455975a9c91d12beeacb575ef91238ef950bc"
+    },
+    {
+      "id": "negative_subnormal_W256_K10",
+      "family": "negative_subnormal",
+      "n": 511,
+      "k": 10,
+      "w": 256,
+      "seed": 130025,
+      "path": "results/phase13/inputs/negative_subnormal_W256_K10.npy",
+      "sha256": "1b99660fb62e509401047a13fc6b2e89704c29c180ab646b637df928072e3e91"
+    },
+    {
+      "id": "normal_neighbors_W256_K10",
+      "family": "normal_neighbors",
+      "n": 513,
+      "k": 10,
+      "w": 256,
+      "seed": 130026,
+      "path": "results/phase13/inputs/normal_neighbors_W256_K10.npy",
+      "sha256": "82cefcd077ff589a45c9d9134be9fe75348628474e5ec684d8abb76e02eaac99"
+    },
+    {
+      "id": "mixed_ties_extremes_W256_K10",
+      "family": "mixed_ties_extremes",
+      "n": 257,
+      "k": 10,
+      "w": 256,
+      "seed": 130027,
+      "path": "results/phase13/inputs/mixed_ties_extremes_W256_K10.npy",
+      "sha256": "e304a7aba787591f8f00ed75cfd46b48db41ab88612a81ff6ec193d06a089728"
+    },
+    {
+      "id": "signed_zero_W256_K10",
+      "family": "signed_zero",
+      "n": 257,
+      "k": 10,
+      "w": 256,
+      "seed": 130028,
+      "path": "results/phase13/inputs/signed_zero_W256_K10.npy",
+      "sha256": "38c1b85a2d71221dbcf915d688b2b3ba0ba47ba37bb24af270534d1cc3e236fe"
+    },
+    {
+      "id": "cross_tile_boundary_W256_K10",
+      "family": "cross_tile_boundary",
+      "n": 513,
+      "k": 10,
+      "w": 256,
+      "seed": 130029,
+      "path": "results/phase13/inputs/cross_tile_boundary_W256_K10.npy",
+      "sha256": "707772a93c69adb2bfdd74653e3dd26219fedc591d1b895dd218b6040317fd91"
+    },
+    {
+      "id": "positive_subnormal_W256_K100",
+      "family": "positive_subnormal",
+      "n": 513,
+      "k": 100,
+      "w": 256,
+      "seed": 130030,
+      "path": "results/phase13/inputs/positive_subnormal_W256_K100.npy",
+      "sha256": "4c03e873836f11e6f414c87cc32416f9a2766d356d7a78ab929eef4e9a2368d0"
+    },
+    {
+      "id": "negative_subnormal_W256_K100",
+      "family": "negative_subnormal",
+      "n": 511,
+      "k": 100,
+      "w": 256,
+      "seed": 130031,
+      "path": "results/phase13/inputs/negative_subnormal_W256_K100.npy",
+      "sha256": "dd0caefc40c93c2ce08b47fa56345edde90fc796ef3fea2e89aeed0c0ad864b4"
+    },
+    {
+      "id": "normal_neighbors_W256_K100",
+      "family": "normal_neighbors",
+      "n": 513,
+      "k": 100,
+      "w": 256,
+      "seed": 130032,
+      "path": "results/phase13/inputs/normal_neighbors_W256_K100.npy",
+      "sha256": "e91298d234c47098172017ddd7a2001eb304ea1b76af89638ef061e74a9cfd2d"
+    },
+    {
+      "id": "mixed_ties_extremes_W256_K100",
+      "family": "mixed_ties_extremes",
+      "n": 257,
+      "k": 100,
+      "w": 256,
+      "seed": 130033,
+      "path": "results/phase13/inputs/mixed_ties_extremes_W256_K100.npy",
+      "sha256": "943bbf331f0dcfd2282ee82666a36abd2f751a7503fc7441a392507028d92b3c"
+    },
+    {
+      "id": "signed_zero_W256_K100",
+      "family": "signed_zero",
+      "n": 257,
+      "k": 100,
+      "w": 256,
+      "seed": 130034,
+      "path": "results/phase13/inputs/signed_zero_W256_K100.npy",
+      "sha256": "7d6f9af6d2143c8f8fd00c0c2c1a030e29cbda659f21de33d56fb16540dc9ed6"
+    },
+    {
+      "id": "cross_tile_boundary_W256_K100",
+      "family": "cross_tile_boundary",
+      "n": 513,
+      "k": 100,
+      "w": 256,
+      "seed": 130035,
+      "path": "results/phase13/inputs/cross_tile_boundary_W256_K100.npy",
+      "sha256": "f44cb85758e6ccbcd29c7beb3c2c4ab0e49a3f3e9721a601bc9cc8bbf07f073e"
+    },
+    {
+      "id": "positive_subnormal_W512_K1",
+      "family": "positive_subnormal",
+      "n": 1025,
+      "k": 1,
+      "w": 512,
+      "seed": 130036,
+      "path": "results/phase13/inputs/positive_subnormal_W512_K1.npy",
+      "sha256": "95f95c67c8bad6b4fcde9c726408d40309b4ccd172af75e86cdbb92ee5e2e522"
+    },
+    {
+      "id": "negative_subnormal_W512_K1",
+      "family": "negative_subnormal",
+      "n": 1023,
+      "k": 1,
+      "w": 512,
+      "seed": 130037,
+      "path": "results/phase13/inputs/negative_subnormal_W512_K1.npy",
+      "sha256": "03a5963a9493d28a489966ae376c9773bcad9b2f97cd06426090da2b969809a9"
+    },
+    {
+      "id": "normal_neighbors_W512_K1",
+      "family": "normal_neighbors",
+      "n": 1025,
+      "k": 1,
+      "w": 512,
+      "seed": 130038,
+      "path": "results/phase13/inputs/normal_neighbors_W512_K1.npy",
+      "sha256": "03bc79db8f8f069a16efbeb2554f77f5699c55eb70a6534ebc6817c2904b58dc"
+    },
+    {
+      "id": "mixed_ties_extremes_W512_K1",
+      "family": "mixed_ties_extremes",
+      "n": 513,
+      "k": 1,
+      "w": 512,
+      "seed": 130039,
+      "path": "results/phase13/inputs/mixed_ties_extremes_W512_K1.npy",
+      "sha256": "be8f2b90d1bb0e0ca8a90088c25fc763f24478f1371a77e5c2eb659965596fd5"
+    },
+    {
+      "id": "signed_zero_W512_K1",
+      "family": "signed_zero",
+      "n": 513,
+      "k": 1,
+      "w": 512,
+      "seed": 130040,
+      "path": "results/phase13/inputs/signed_zero_W512_K1.npy",
+      "sha256": "1acacf2023bdabccb712bf040046214dba17224f40ea44324a9da3f1cce924a7"
+    },
+    {
+      "id": "cross_tile_boundary_W512_K1",
+      "family": "cross_tile_boundary",
+      "n": 1025,
+      "k": 1,
+      "w": 512,
+      "seed": 130041,
+      "path": "results/phase13/inputs/cross_tile_boundary_W512_K1.npy",
+      "sha256": "952b1ab26ffd6173b5b1cc7239944c01c83255bc680cbe9117d8661baac5b1bc"
+    },
+    {
+      "id": "positive_subnormal_W512_K10",
+      "family": "positive_subnormal",
+      "n": 1025,
+      "k": 10,
+      "w": 512,
+      "seed": 130042,
+      "path": "results/phase13/inputs/positive_subnormal_W512_K10.npy",
+      "sha256": "42f9c0a1343d28119bb4ffc2d5f42a215407bc757e7256db2596f7499846c6a3"
+    },
+    {
+      "id": "negative_subnormal_W512_K10",
+      "family": "negative_subnormal",
+      "n": 1023,
+      "k": 10,
+      "w": 512,
+      "seed": 130043,
+      "path": "results/phase13/inputs/negative_subnormal_W512_K10.npy",
+      "sha256": "facf69eb7f08f53b31e88baba24df98aac629e1ad4a9802eba45d3b82935e752"
+    },
+    {
+      "id": "normal_neighbors_W512_K10",
+      "family": "normal_neighbors",
+      "n": 1025,
+      "k": 10,
+      "w": 512,
+      "seed": 130044,
+      "path": "results/phase13/inputs/normal_neighbors_W512_K10.npy",
+      "sha256": "0c669c4905d98e454097bd58bb3a870e7286f62bd290804c42a8582aac509df2"
+    },
+    {
+      "id": "mixed_ties_extremes_W512_K10",
+      "family": "mixed_ties_extremes",
+      "n": 513,
+      "k": 10,
+      "w": 512,
+      "seed": 130045,
+      "path": "results/phase13/inputs/mixed_ties_extremes_W512_K10.npy",
+      "sha256": "5a5c2b8cd4907142d757a7ea9cd69e7511b9700d279531a8f4ade6f08c9c2b10"
+    },
+    {
+      "id": "signed_zero_W512_K10",
+      "family": "signed_zero",
+      "n": 513,
+      "k": 10,
+      "w": 512,
+      "seed": 130046,
+      "path": "results/phase13/inputs/signed_zero_W512_K10.npy",
+      "sha256": "1e7206f94c75d05a0d690685cdfc00bae0e946a5b484b91ab0eb6ad896276a07"
+    },
+    {
+      "id": "cross_tile_boundary_W512_K10",
+      "family": "cross_tile_boundary",
+      "n": 1025,
+      "k": 10,
+      "w": 512,
+      "seed": 130047,
+      "path": "results/phase13/inputs/cross_tile_boundary_W512_K10.npy",
+      "sha256": "b8d1629f93d6e09984e2d07bc17de0b3525826dcbe0c957c4a428462951e7214"
+    },
+    {
+      "id": "positive_subnormal_W512_K100",
+      "family": "positive_subnormal",
+      "n": 1025,
+      "k": 100,
+      "w": 512,
+      "seed": 130048,
+      "path": "results/phase13/inputs/positive_subnormal_W512_K100.npy",
+      "sha256": "31328a6bd74a265e9a0d0b4a2139cf744a8cb2ae3c3504a66c82e2587f9c95fc"
+    },
+    {
+      "id": "negative_subnormal_W512_K100",
+      "family": "negative_subnormal",
+      "n": 1023,
+      "k": 100,
+      "w": 512,
+      "seed": 130049,
+      "path": "results/phase13/inputs/negative_subnormal_W512_K100.npy",
+      "sha256": "da3a7caac25590297d870150d9ffd04601eb5f61aa43e7a909aa925cf233d4c0"
+    },
+    {
+      "id": "normal_neighbors_W512_K100",
+      "family": "normal_neighbors",
+      "n": 1025,
+      "k": 100,
+      "w": 512,
+      "seed": 130050,
+      "path": "results/phase13/inputs/normal_neighbors_W512_K100.npy",
+      "sha256": "47a6c56560124c3b308966a9ef3f7aa3f044a2f7c1db6e3bf3b5abc470f18c3d"
+    },
+    {
+      "id": "mixed_ties_extremes_W512_K100",
+      "family": "mixed_ties_extremes",
+      "n": 513,
+      "k": 100,
+      "w": 512,
+      "seed": 130051,
+      "path": "results/phase13/inputs/mixed_ties_extremes_W512_K100.npy",
+      "sha256": "5d98e3b092d4dfb1d8f03d5aadee5e11ed5c3952d7d0af89d06df3744db3ab5c"
+    },
+    {
+      "id": "signed_zero_W512_K100",
+      "family": "signed_zero",
+      "n": 513,
+      "k": 100,
+      "w": 512,
+      "seed": 130052,
+      "path": "results/phase13/inputs/signed_zero_W512_K100.npy",
+      "sha256": "ca707e423194cc00e6c188377e82c8fb98f453a64c7ef070ed5a0ce6731a75aa"
+    },
+    {
+      "id": "cross_tile_boundary_W512_K100",
+      "family": "cross_tile_boundary",
+      "n": 1025,
+      "k": 100,
+      "w": 512,
+      "seed": 130053,
+      "path": "results/phase13/inputs/cross_tile_boundary_W512_K100.npy",
+      "sha256": "76befa83a1df53bfc0788cf7fcd157f0294e93cb12a640f791980961850b2a81"
+    }
+  ],
+  "configs": [
+    "fp16",
+    "promotion",
+    "topk",
+    "reshape",
+    "combined",
+    "int32"
+  ],
+  "properties": {
+    "fp16": {
+      "NPU_COMPILER_TYPE": "PLUGIN"
+    },
+    "promotion": {
+      "NPU_COMPILER_TYPE": "PLUGIN"
+    },
+    "topk": {
+      "NPU_COMPILER_TYPE": "PLUGIN",
+      "NPU_COMPILATION_MODE_PARAMS": "compute-layers-with-higher-precision=TopK"
+    },
+    "reshape": {
+      "NPU_COMPILER_TYPE": "PLUGIN",
+      "NPU_COMPILATION_MODE_PARAMS": "compute-layers-with-higher-precision=Reshape"
+    },
+    "combined": {
+      "NPU_COMPILER_TYPE": "PLUGIN",
+      "NPU_COMPILATION_MODE_PARAMS": "compute-layers-with-higher-precision=TopK,Reshape"
+    },
+    "int32": {
+      "NPU_COMPILER_TYPE": "PLUGIN"
+    }
+  },
+  "sessions": 3,
+  "repeats": 2,
+  "cpu_repeats": 1,
+  "schedule": [
+    [
+      "2026.4.1",
+      "1"
+    ],
+    [
+      "2026.3.1",
+      "1"
+    ],
+    [
+      "2026.2.1",
+      "1"
+    ],
+    [
+      "2026.3.1",
+      "2"
+    ],
+    [
+      "2026.2.1",
+      "2"
+    ],
+    [
+      "2026.4.1",
+      "2"
+    ],
+    [
+      "2026.2.1",
+      "3"
+    ],
+    [
+      "2026.4.1",
+      "3"
+    ],
+    [
+      "2026.3.1",
+      "3"
+    ],
+    [
+      "2026.4.1",
+      "default"
+    ],
+    [
+      "2026.3.1",
+      "default"
+    ],
+    [
+      "2026.2.1",
+      "default"
+    ],
+    [
+      "2026.4.1",
+      "topk"
+    ],
+    [
+      "2026.3.1",
+      "topk"
+    ],
+    [
+      "2026.2.1",
+      "topk"
+    ]
+  ],
+  "adjacent_inputs": {
+    "results/phase13/numerical/adjacent_default/all_finite_adjacent_f16/input.npy": "9316ae611a59dbf6e1c612fc56d54eb9d2528a09c16d7be43a55f4ce871ebed7",
+    "results/phase13/numerical/adjacent_default/all_finite_adjacent_promoted/input.npy": "9316ae611a59dbf6e1c612fc56d54eb9d2528a09c16d7be43a55f4ce871ebed7",
+    "results/phase13/numerical/adjacent_protected/all_finite_adjacent_f16/input.npy": "9316ae611a59dbf6e1c612fc56d54eb9d2528a09c16d7be43a55f4ce871ebed7",
+    "results/phase13/numerical/adjacent_protected/all_finite_adjacent_promoted/input.npy": "9316ae611a59dbf6e1c612fc56d54eb9d2528a09c16d7be43a55f4ce871ebed7"
+  },
+  "implementation": [
+    "scripts/phase14_analyze.py",
+    "scripts/phase14_common.py",
+    "scripts/phase14_environment.py",
+    "scripts/phase14_freeze.py",
+    "scripts/phase14_metrics.py",
+    "scripts/phase14_preflight_review.py",
+    "scripts/phase14_run.py",
+    "scripts/phase13_common.py",
+    "scripts/probe_stable_integer_hierarchy.py",
+    "scripts/probe_topk_numerical_path.py"
+  ],
+  "contract": [
+    "structure",
+    "membership",
+    "values",
+    "stable",
+    "returned_sorted",
+    "source_sorted",
+    "complete"
+  ],
+  "protocol": [
+    "# Prospective Phase 14 protocol",
+    "",
+    "Local Git freeze only. The machine-readable schedule, inputs with SHA-256, source list and this protocol precede confirmatory collection. A separate freeze binds their commit and digests. Prior observations are historical. A preflight with ordinary repeated integers (N=193, W=128, K=5) checked placement and compilation. Preflight checks initially assumed a two-dimensional Gather output. Native IDs are [1,1,K]. The saved smoke arrays were rescored before freezing, without replacement. The oldest release disagreed on stable ties across configurations. Include every runnable release regardless of that observation. No smoke input enters confirmation.",
+    "",
+    "## Questions and design",
+    "",
+    "1. Do FP16 failures persist?",
+    "2. Does protecting TopK alone leave hierarchical failures?",
+    "3. Does combined TopK and Reshape preservation pass every case?",
+    "4. Does stable INT32 satisfy the contract?",
+    "5. Are affected cases, returned identifiers and values identical?",
+    "6. Does behavior differ across packages under the shared driver and core property? Evaluate the compiled-model compiler separately.",
+    "7. Does protected direct selection pass while the protected promoted hierarchy fails? This compares bounded suites with different inputs and shapes, without isolating topology causally.",
+    "",
+    "A, B, C denote PyPI 2026.4.1, 2026.3.1 and 2026.2.1 on this Core Ultra 7 255H / Intel AI Boost 3720. Require Windows build 26300, driver 1005540, core compiler 524291, Python 3.11.0, NumPy 2.4.6, matched preflight packages and plugin build for each environment, AC Balanced without saver. CPU and NPU must be explicit. Runtime, plugin, bundled PLUGIN compiler and package paths may differ by release. Record compiled properties, loaded module paths and hashes. Per-process temporary/cache paths, no explicit OpenVINO disk cache, no claim of controlling hidden driver state. PyTorch, CUDA and embedding packages are unnecessary for the numerical study. Phase 13 is a separate historical comparison with differing driver and reported compiler. No Phase 13 environment gate is invoked to qualify Phase 14.",
+    "",
+    "## Collection",
+    "",
+    "Run ABC, BCA, CAB in three sequential rounds with one fresh process per letter. Within each process follow the archived manifest in order. Verify all 54 archived input hashes. Use the exact six families, seeds, lengths and W by K combinations specified there. For each case run FP16 hierarchy, promotion, TopK only, Reshape only, combined and stable INT32 in that order. Build using the historical factories with stable max/value sorting and PLUGIN. Use original layer precision strings and no graph edits. Pad the final tile with negative infinity or INT32 minimum. Cache within process by configuration/N/K/W. Execute CPU once then NPU twice on the same request per backend. Store untouched tensors before scoring. Per version plan 1,944 NPU and 972 CPU calls, 324 and 162 per configuration respectively. No timing inference.",
+    "",
+    "Extract nine cross-tile settings N=2W+1 as a subset, including W=128,K=10. The test fixture verifies the specified witness against its archived file. For valid results report one-based source ranks, exact stable winner hits, omitted count, overlap hits/K and loss 1-overlap. A malformed result has no overlap or rank. Count sorted-but-wrong as valid nonincreasing returned values with a failed complete contract. No retrieval-quality inference.",
+    "",
+    "After the panel launch separate default and TopK-protected processes per release in the listed order. Use the historical adjacent generator and graph builder, finite uint16-view values in stable numeric ascending order including +0 before -0, batch [63487,2], K=1. Check bytes against original. One CPU and one NPU call each for direct and promoted. Use equivalent vectorized predicates and cross-check with the scalar probe. Partition into negative and positive subnormal interiors including their zero neighbor, two minimum-normal crossings, signed-zero pair and remaining normal pairs. Retain exact zero-based row sets. Export source and available runtime models for each adjacent graph and the six witness graphs in session one. Compare normalized operation attributes, ports, connectivity and constants separately from literal serialization. Runtime graphs need not reveal internal transformations.",
+    "",
+    "## Endpoints and comparisons",
+    "",
+    "Primary endpoint is complete correctness per input/configuration, with membership, association and stable sequence reported separately. Secondary diagnostics include structural errors, two orders, CPU agreement, consistency, raw changes, subset and adjacent behavior. Accept only finite FP16 input. Rank descending numerically then ascending zero-based ID with signed zeros equal. Independent NumPy lexsort defines stable winners. Require K integer, unique, in-range IDs and graph shapes [1,K] values and [1,1,K] IDs for the hierarchy. Historical saved IDs have the singleton axis restored solely for comparison. Require every strictly above-cutoff winner and no below-cutoff ID, exact returned value for each ID (integer score code for INT32), exact stable ID sequence and both returned and source scores nonincreasing. Apply all conditions conjunctively. Malformed IDs invalidate dependent predicates. Report overlapping failures separately. Adjacent tensors each have shape [63487,1].",
+    "",
+    "Count per-call failures and classify cases only with six scheduled calls agreeing on the predicate. Record raw repeat variation separately. Missing, inconsistent and unsupported cases have no paired classification. Compare P13 to each version and all ordered earlier-listed to later-listed pairs. PP/PF/FP/FF are in reference then comparison order. Report intersections, unions and intersection/union over paired cases (null, explicitly both-empty, for an empty union). Compare dtype, shape and bytes including zero signs for invariant outputs. No independent-sample tests, population rates or confidence intervals. Report exact reproduction only with full coverage, identical classifications and raw outputs. Distinguish persisting failures with changed outputs from newly failing or recovered inputs. Report any combined or INT32 counterexample. Examine fresh A versus history before interpreting B and C. A change is a package association, with causal attribution limited by the loaded components.",
+    "",
+    "Keep all compile, construction and inference errors separately from numerical results. Continue supported cases. Stop on invalid placement, missing device, digest/environment drift or infrastructure failure. Preserve partial files and logs. No outcome exclusion, replacement attempts, adaptive sample size or success stopping. Timestamp and separately commit any required amendment before affected work. Performance requires a separate subsequent feasibility assessment and prospective freeze."
+  ]
+}
