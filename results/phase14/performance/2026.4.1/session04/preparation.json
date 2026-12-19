@@ -1,0 +1,65 @@
+{
+  "placement": {
+    "fp32": [
+      "NPU"
+    ],
+    "int32": [
+      "NPU"
+    ],
+    "fp16_static": [
+      "NPU"
+    ],
+    "native_npu": {
+      "requested": "NPU",
+      "kernel": "native",
+      "compiler_type_requested": "PLUGIN",
+      "reported_execution_devices": {
+        "11": [
+          "NPU"
+        ]
+      },
+      "reported_compiler_type": {
+        "11": "CompilerType.PLUGIN"
+      },
+      "prepared_k": [
+        11
+      ],
+      "execution_mode": "batched",
+      "tile_batch": 1,
+      "adaptive_policy": "fixed"
+    },
+    "cpp": {
+      "requested": "CPU",
+      "library": "native/build/cats_topk.dll"
+    },
+    "cuda": {
+      "requested": "cuda",
+      "torch_version": "2.11.0+cu128",
+      "stable_tie_policy": true,
+      "device_index": 0,
+      "device_name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "compute_capability": [
+        12,
+        0
+      ]
+    }
+  },
+  "ms": 381.9249,
+  "errors": {},
+  "modules": {
+    ".venv-phase14-2026.4.1/Lib/site-packages/openvino/_pyopenvino.cp311-win_amd64.pyd": "0b11eb634fb9f1455ed48b5977ddae6e3aac8ea8071b075e91869677b9984b87",
+    ".venv-phase14-2026.4.1/Lib/site-packages/openvino/libs/openvino.dll": "d542bb3374854d3c3e62084d93d0bdd6743be10d3ce06af8d3f65d41f0cb0107",
+    ".venv-phase14-2026.4.1/Lib/site-packages/openvino/libs/openvino_auto_batch_plugin.dll": "9251b4f335c3659d5d189b39363b2513f70e92e06a362c52a18f1bf658faf8af",
+    ".venv-phase14-2026.4.1/Lib/site-packages/openvino/libs/openvino_auto_plugin.dll": "2265d8451333b82ea6167ae98fd3a682f7b9685d7f71023a35d2ad0e5296d399",
+    ".venv-phase14-2026.4.1/Lib/site-packages/openvino/libs/openvino_hetero_plugin.dll": "41ca1a695dbba47c568abdbe1c6478d974a3676266fd66e8a361bbabe0c4d761",
+    ".venv-phase14-2026.4.1/Lib/site-packages/openvino/libs/openvino_intel_cpu_plugin.dll": "d0588502ba538e76b77c4bb17c469be25c3eb4200fcff2ef8c6d85d6ba60d49e",
+    ".venv-phase14-2026.4.1/Lib/site-packages/openvino/libs/openvino_intel_gpu_plugin.dll": "cc59d98e56dd61b166c4a99268ae3b36afb3d6f95c69d7b9fd07a9d6e29fa0bf",
+    ".venv-phase14-2026.4.1/Lib/site-packages/openvino/libs/openvino_intel_npu_compiler.dll": "d22c1eb78729654a447d4d7b454d9b083d463b9d02c0e635d05bbf1f0c813310",
+    ".venv-phase14-2026.4.1/Lib/site-packages/openvino/libs/openvino_intel_npu_compiler_loader.dll": "c9413f27fd1b3e52769c94ae1a7b31fb282f3d29455d7f522a3fe24a99a29943",
+    ".venv-phase14-2026.4.1/Lib/site-packages/openvino/libs/openvino_intel_npu_plugin.dll": "8989df6f41b709a5b6f7a3c4f13c96877b91366767346350a89c1a6b0e30fb75",
+    "C:/Windows/System32/DriverStore/FileRepository/npu.inf_amd64_597e96d1fdad31a4/npu_level_zero_umd.dll": "6a3ce11595a942e1e9bafc5b693a22ed304ea2451546607c11314b14f0755699",
+    "C:/Windows/System32/DriverStore/FileRepository/npu.inf_amd64_597e96d1fdad31a4/openvino_intel_npu_compiler_loader.dll": "8df6d149c80841d6eaeb78acb526530823992f1fd7916451da40f480b9cb5162"
+  },
+  "torch_threads": 16,
+  "cuda": "NVIDIA GeForce RTX 5060 Laptop GPU"
+}

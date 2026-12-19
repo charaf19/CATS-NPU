@@ -1,0 +1,221 @@
+{
+  "utc": "2026-12-19T13:47:57.798637+00:00",
+  "reason": "User-requested pause. Scheduler stopped during the last child. It finished writing all eight queries and the end power record. Its launcher exit status was not captured. No replacements or statistical inference.",
+  "sessions": [
+    {
+      "version": "2026.4.1",
+      "session": 1,
+      "end": {
+        "utc": "2026-12-19T13:39:14.230696+00:00",
+        "power": {
+          "ac_connected": true,
+          "battery_percent": 100,
+          "battery_saver": false,
+          "power_plan": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)"
+        }
+      },
+      "launcher_exit": 0
+    },
+    {
+      "version": "2026.3.1",
+      "session": 1,
+      "end": {
+        "utc": "2026-12-19T13:39:47.654396+00:00",
+        "power": {
+          "ac_connected": true,
+          "battery_percent": 100,
+          "battery_saver": false,
+          "power_plan": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)"
+        }
+      },
+      "launcher_exit": 0
+    },
+    {
+      "version": "2026.2.1",
+      "session": 1,
+      "end": {
+        "utc": "2026-12-19T13:40:26.972333+00:00",
+        "power": {
+          "ac_connected": true,
+          "battery_percent": 100,
+          "battery_saver": false,
+          "power_plan": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)"
+        }
+      },
+      "launcher_exit": 0
+    },
+    {
+      "version": "2026.4.1",
+      "session": 2,
+      "end": {
+        "utc": "2026-12-19T13:41:00.876544+00:00",
+        "power": {
+          "ac_connected": true,
+          "battery_percent": 100,
+          "battery_saver": false,
+          "power_plan": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)"
+        }
+      },
+      "launcher_exit": 0
+    },
+    {
+      "version": "2026.2.1",
+      "session": 2,
+      "end": {
+        "utc": "2026-12-19T13:41:38.156431+00:00",
+        "power": {
+          "ac_connected": true,
+          "battery_percent": 100,
+          "battery_saver": false,
+          "power_plan": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)"
+        }
+      },
+      "launcher_exit": 0
+    },
+    {
+      "version": "2026.3.1",
+      "session": 2,
+      "end": {
+        "utc": "2026-12-19T13:42:12.823261+00:00",
+        "power": {
+          "ac_connected": true,
+          "battery_percent": 100,
+          "battery_saver": false,
+          "power_plan": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)"
+        }
+      },
+      "launcher_exit": 0
+    },
+    {
+      "version": "2026.3.1",
+      "session": 3,
+      "end": {
+        "utc": "2026-12-19T13:42:46.916646+00:00",
+        "power": {
+          "ac_connected": true,
+          "battery_percent": 100,
+          "battery_saver": false,
+          "power_plan": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)"
+        }
+      },
+      "launcher_exit": 0
+    },
+    {
+      "version": "2026.4.1",
+      "session": 3,
+      "end": {
+        "utc": "2026-12-19T13:43:21.512371+00:00",
+        "power": {
+          "ac_connected": true,
+          "battery_percent": 100,
+          "battery_saver": false,
+          "power_plan": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)"
+        }
+      },
+      "launcher_exit": 0
+    },
+    {
+      "version": "2026.2.1",
+      "session": 3,
+      "end": {
+        "utc": "2026-12-19T13:44:01.815980+00:00",
+        "power": {
+          "ac_connected": true,
+          "battery_percent": 100,
+          "battery_saver": false,
+          "power_plan": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)"
+        }
+      },
+      "launcher_exit": 0
+    },
+    {
+      "version": "2026.3.1",
+      "session": 4,
+      "end": {
+        "utc": "2026-12-19T13:44:35.644134+00:00",
+        "power": {
+          "ac_connected": true,
+          "battery_percent": 100,
+          "battery_saver": false,
+          "power_plan": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)"
+        }
+      },
+      "launcher_exit": 0
+    },
+    {
+      "version": "2026.2.1",
+      "session": 4,
+      "end": {
+        "utc": "2026-12-19T13:45:11.255620+00:00",
+        "power": {
+          "ac_connected": true,
+          "battery_percent": 100,
+          "battery_saver": false,
+          "power_plan": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)"
+        }
+      },
+      "launcher_exit": 0
+    },
+    {
+      "version": "2026.4.1",
+      "session": 4,
+      "end": {
+        "utc": "2026-12-19T13:45:47.029761+00:00",
+        "power": {
+          "ac_connected": true,
+          "battery_percent": 100,
+          "battery_saver": false,
+          "power_plan": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)"
+        }
+      },
+      "launcher_exit": 0
+    },
+    {
+      "version": "2026.2.1",
+      "session": 5,
+      "end": {
+        "utc": "2026-12-19T13:46:26.272567+00:00",
+        "power": {
+          "ac_connected": true,
+          "battery_percent": 100,
+          "battery_saver": false,
+          "power_plan": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)"
+        }
+      },
+      "launcher_exit": 0
+    },
+    {
+      "version": "2026.4.1",
+      "session": 5,
+      "end": {
+        "utc": "2026-12-19T13:46:59.667938+00:00",
+        "power": {
+          "ac_connected": true,
+          "battery_percent": 100,
+          "battery_saver": false,
+          "power_plan": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)"
+        }
+      },
+      "launcher_exit": 0
+    },
+    {
+      "version": "2026.3.1",
+      "session": 5,
+      "end": {
+        "utc": "2026-12-19T13:47:32.953744+00:00",
+        "power": {
+          "ac_connected": true,
+          "battery_percent": 100,
+          "battery_saver": false,
+          "power_plan": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)"
+        }
+      },
+      "launcher_exit": null
+    }
+  ],
+  "planned": 36,
+  "counts": {
+    "warmup": 1440,
+    "timed": 4320
+  }
+}

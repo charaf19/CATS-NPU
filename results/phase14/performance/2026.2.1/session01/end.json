@@ -1,0 +1,9 @@
+{
+  "utc": "2026-12-19T13:40:26.972333+00:00",
+  "power": {
+    "ac_connected": true,
+    "battery_percent": 100,
+    "battery_saver": false,
+    "power_plan": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)"
+  }
+}
