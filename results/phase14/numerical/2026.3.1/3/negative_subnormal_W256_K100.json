@@ -1,0 +1,464 @@
+{
+  "case": {
+    "id": "negative_subnormal_W256_K100",
+    "family": "negative_subnormal",
+    "n": 511,
+    "k": 100,
+    "w": 256,
+    "seed": 130031,
+    "path": "results/phase13/inputs/negative_subnormal_W256_K100.npy",
+    "sha256": "dd0caefc40c93c2ce08b47fa56345edde90fc796ef3fea2e89aeed0c0ad864b4"
+  },
+  "configs": {
+    "fp16": {
+      "graph": "fp16_511_100_256",
+      "input_shape": [
+        2,
+        256
+      ],
+      "runs": [
+        {
+          "device": "CPU",
+          "repeat": 0,
+          "key": "fp16_CPU0",
+          "start": "2026-12-19T13:31:29.599140+00:00",
+          "values": {
+            "dtype": "float16",
+            "shape": [
+              1,
+              100
+            ]
+          },
+          "ids": {
+            "dtype": "int32",
+            "shape": [
+              1,
+              1,
+              100
+            ]
+          },
+          "end": "2026-12-19T13:31:29.599140+00:00"
+        },
+        {
+          "device": "NPU",
+          "repeat": 0,
+          "key": "fp16_NPU0",
+          "start": "2026-12-19T13:31:29.600136+00:00",
+          "values": {
+            "dtype": "float16",
+            "shape": [
+              1,
+              100
+            ]
+          },
+          "ids": {
+            "dtype": "int32",
+            "shape": [
+              1,
+              1,
+              100
+            ]
+          },
+          "end": "2026-12-19T13:31:29.603136+00:00"
+        },
+        {
+          "device": "NPU",
+          "repeat": 1,
+          "key": "fp16_NPU1",
+          "start": "2026-12-19T13:31:29.603136+00:00",
+          "values": {
+            "dtype": "float16",
+            "shape": [
+              1,
+              100
+            ]
+          },
+          "ids": {
+            "dtype": "int32",
+            "shape": [
+              1,
+              1,
+              100
+            ]
+          },
+          "end": "2026-12-19T13:31:29.604142+00:00"
+        }
+      ]
+    },
+    "promotion": {
+      "graph": "promotion_511_100_256",
+      "input_shape": [
+        2,
+        256
+      ],
+      "runs": [
+        {
+          "device": "CPU",
+          "repeat": 0,
+          "key": "promotion_CPU0",
+          "start": "2026-12-19T13:31:29.705964+00:00",
+          "values": {
+            "dtype": "float32",
+            "shape": [
+              1,
+              100
+            ]
+          },
+          "ids": {
+            "dtype": "int32",
+            "shape": [
+              1,
+              1,
+              100
+            ]
+          },
+          "end": "2026-12-19T13:31:29.707158+00:00"
+        },
+        {
+          "device": "NPU",
+          "repeat": 0,
+          "key": "promotion_NPU0",
+          "start": "2026-12-19T13:31:29.707158+00:00",
+          "values": {
+            "dtype": "float32",
+            "shape": [
+              1,
+              100
+            ]
+          },
+          "ids": {
+            "dtype": "int32",
+            "shape": [
+              1,
+              1,
+              100
+            ]
+          },
+          "end": "2026-12-19T13:31:29.710162+00:00"
+        },
+        {
+          "device": "NPU",
+          "repeat": 1,
+          "key": "promotion_NPU1",
+          "start": "2026-12-19T13:31:29.710162+00:00",
+          "values": {
+            "dtype": "float32",
+            "shape": [
+              1,
+              100
+            ]
+          },
+          "ids": {
+            "dtype": "int32",
+            "shape": [
+              1,
+              1,
+              100
+            ]
+          },
+          "end": "2026-12-19T13:31:29.711163+00:00"
+        }
+      ]
+    },
+    "topk": {
+      "graph": "topk_511_100_256",
+      "input_shape": [
+        2,
+        256
+      ],
+      "runs": [
+        {
+          "device": "CPU",
+          "repeat": 0,
+          "key": "topk_CPU0",
+          "start": "2026-12-19T13:31:29.802936+00:00",
+          "values": {
+            "dtype": "float32",
+            "shape": [
+              1,
+              100
+            ]
+          },
+          "ids": {
+            "dtype": "int32",
+            "shape": [
+              1,
+              1,
+              100
+            ]
+          },
+          "end": "2026-12-19T13:31:29.802936+00:00"
+        },
+        {
+          "device": "NPU",
+          "repeat": 0,
+          "key": "topk_NPU0",
+          "start": "2026-12-19T13:31:29.802936+00:00",
+          "values": {
+            "dtype": "float32",
+            "shape": [
+              1,
+              100
+            ]
+          },
+          "ids": {
+            "dtype": "int32",
+            "shape": [
+              1,
+              1,
+              100
+            ]
+          },
+          "end": "2026-12-19T13:31:29.807232+00:00"
+        },
+        {
+          "device": "NPU",
+          "repeat": 1,
+          "key": "topk_NPU1",
+          "start": "2026-12-19T13:31:29.807232+00:00",
+          "values": {
+            "dtype": "float32",
+            "shape": [
+              1,
+              100
+            ]
+          },
+          "ids": {
+            "dtype": "int32",
+            "shape": [
+              1,
+              1,
+              100
+            ]
+          },
+          "end": "2026-12-19T13:31:29.808232+00:00"
+        }
+      ]
+    },
+    "reshape": {
+      "graph": "reshape_511_100_256",
+      "input_shape": [
+        2,
+        256
+      ],
+      "runs": [
+        {
+          "device": "CPU",
+          "repeat": 0,
+          "key": "reshape_CPU0",
+          "start": "2026-12-19T13:31:29.906121+00:00",
+          "values": {
+            "dtype": "float32",
+            "shape": [
+              1,
+              100
+            ]
+          },
+          "ids": {
+            "dtype": "int32",
+            "shape": [
+              1,
+              1,
+              100
+            ]
+          },
+          "end": "2026-12-19T13:31:29.906121+00:00"
+        },
+        {
+          "device": "NPU",
+          "repeat": 0,
+          "key": "reshape_NPU0",
+          "start": "2026-12-19T13:31:29.906121+00:00",
+          "values": {
+            "dtype": "float32",
+            "shape": [
+              1,
+              100
+            ]
+          },
+          "ids": {
+            "dtype": "int32",
+            "shape": [
+              1,
+              1,
+              100
+            ]
+          },
+          "end": "2026-12-19T13:31:29.910340+00:00"
+        },
+        {
+          "device": "NPU",
+          "repeat": 1,
+          "key": "reshape_NPU1",
+          "start": "2026-12-19T13:31:29.910340+00:00",
+          "values": {
+            "dtype": "float32",
+            "shape": [
+              1,
+              100
+            ]
+          },
+          "ids": {
+            "dtype": "int32",
+            "shape": [
+              1,
+              1,
+              100
+            ]
+          },
+          "end": "2026-12-19T13:31:29.911347+00:00"
+        }
+      ]
+    },
+    "combined": {
+      "graph": "combined_511_100_256",
+      "input_shape": [
+        2,
+        256
+      ],
+      "runs": [
+        {
+          "device": "CPU",
+          "repeat": 0,
+          "key": "combined_CPU0",
+          "start": "2026-12-19T13:31:29.992003+00:00",
+          "values": {
+            "dtype": "float32",
+            "shape": [
+              1,
+              100
+            ]
+          },
+          "ids": {
+            "dtype": "int32",
+            "shape": [
+              1,
+              1,
+              100
+            ]
+          },
+          "end": "2026-12-19T13:31:29.993556+00:00"
+        },
+        {
+          "device": "NPU",
+          "repeat": 0,
+          "key": "combined_NPU0",
+          "start": "2026-12-19T13:31:29.993556+00:00",
+          "values": {
+            "dtype": "float32",
+            "shape": [
+              1,
+              100
+            ]
+          },
+          "ids": {
+            "dtype": "int32",
+            "shape": [
+              1,
+              1,
+              100
+            ]
+          },
+          "end": "2026-12-19T13:31:29.997017+00:00"
+        },
+        {
+          "device": "NPU",
+          "repeat": 1,
+          "key": "combined_NPU1",
+          "start": "2026-12-19T13:31:29.997017+00:00",
+          "values": {
+            "dtype": "float32",
+            "shape": [
+              1,
+              100
+            ]
+          },
+          "ids": {
+            "dtype": "int32",
+            "shape": [
+              1,
+              1,
+              100
+            ]
+          },
+          "end": "2026-12-19T13:31:29.998033+00:00"
+        }
+      ]
+    },
+    "int32": {
+      "graph": "int32_511_100_256",
+      "input_shape": [
+        2,
+        256
+      ],
+      "runs": [
+        {
+          "device": "CPU",
+          "repeat": 0,
+          "key": "int32_CPU0",
+          "start": "2026-12-19T13:31:30.070934+00:00",
+          "values": {
+            "dtype": "int32",
+            "shape": [
+              1,
+              100
+            ]
+          },
+          "ids": {
+            "dtype": "int32",
+            "shape": [
+              1,
+              1,
+              100
+            ]
+          },
+          "end": "2026-12-19T13:31:30.071928+00:00"
+        },
+        {
+          "device": "NPU",
+          "repeat": 0,
+          "key": "int32_NPU0",
+          "start": "2026-12-19T13:31:30.071928+00:00",
+          "values": {
+            "dtype": "int32",
+            "shape": [
+              1,
+              100
+            ]
+          },
+          "ids": {
+            "dtype": "int32",
+            "shape": [
+              1,
+              1,
+              100
+            ]
+          },
+          "end": "2026-12-19T13:31:30.074927+00:00"
+        },
+        {
+          "device": "NPU",
+          "repeat": 1,
+          "key": "int32_NPU1",
+          "start": "2026-12-19T13:31:30.074927+00:00",
+          "values": {
+            "dtype": "int32",
+            "shape": [
+              1,
+              100
+            ]
+          },
+          "ids": {
+            "dtype": "int32",
+            "shape": [
+              1,
+              1,
+              100
+            ]
+          },
+          "end": "2026-12-19T13:31:30.075928+00:00"
+        }
+      ]
+    }
+  }
+}

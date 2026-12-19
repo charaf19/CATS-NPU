@@ -1,0 +1,47 @@
+{
+  "input": "results/phase13/numerical/adjacent_default/all_finite_adjacent_promoted/input.npy",
+  "runs": [
+    {
+      "device": "CPU",
+      "repeat": 0,
+      "key": "promote_CPU0",
+      "start": "2026-12-19T13:31:44.229445+00:00",
+      "values": {
+        "dtype": "float32",
+        "shape": [
+          63487,
+          1
+        ]
+      },
+      "ids": {
+        "dtype": "int32",
+        "shape": [
+          63487,
+          1
+        ]
+      },
+      "end": "2026-12-19T13:31:44.231443+00:00"
+    },
+    {
+      "device": "NPU",
+      "repeat": 0,
+      "key": "promote_NPU0",
+      "start": "2026-12-19T13:31:44.231443+00:00",
+      "values": {
+        "dtype": "float32",
+        "shape": [
+          63487,
+          1
+        ]
+      },
+      "ids": {
+        "dtype": "int32",
+        "shape": [
+          63487,
+          1
+        ]
+      },
+      "end": "2026-12-19T13:31:44.235947+00:00"
+    }
+  ]
+}

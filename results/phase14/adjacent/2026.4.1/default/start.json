@@ -1,0 +1,137 @@
+{
+  "utc": "2026-12-19T13:31:40.892615+00:00",
+  "pid": 17832,
+  "git": "fca414b75742841b93fee86a1fc1e6419c94216c",
+  "python": "3.11.0 (main, Oct 24 2022, 18:26:48) [MSC v.1933 64 bit (AMD64)]",
+  "windows": "10.0.26300",
+  "cpu": "Intel(R) Core(TM) Ultra 7 255H",
+  "npu": {
+    "FULL_DEVICE_NAME": "Intel(R) AI Boost",
+    "DEVICE_ARCHITECTURE": "3720",
+    "NPU_DRIVER_VERSION": "1005540",
+    "NPU_COMPILER_VERSION": "524291"
+  },
+  "power": {
+    "ac_connected": true,
+    "battery_percent": 100,
+    "battery_saver": false,
+    "power_plan": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)"
+  },
+  "devices": [
+    "CPU",
+    "GPU.0",
+    "GPU.1",
+    "NPU"
+  ],
+  "version": "2026.4.1",
+  "build": "2026.4.1-22982-e213a147257-releases/2026/4",
+  "location": ".venv-phase14-2026.4.1/Lib/site-packages/openvino/__init__.py",
+  "plugins": {
+    "CPU": {
+      "CPU": [
+        "2026.4.1-22982-e213a147257-releases/2026/4",
+        "openvino_intel_cpu_plugin"
+      ]
+    },
+    "NPU": {
+      "NPU": [
+        "2026.4.1-22982-e213a147257-releases/2026/4",
+        "openvino_intel_npu_plugin"
+      ]
+    }
+  },
+  "properties": [
+    "AVAILABLE_DEVICES",
+    "CACHE_DIR",
+    "CACHE_ENCRYPTION_CALLBACKS",
+    "CACHE_MODE",
+    "COMPATIBILITY_CHECK",
+    "COMPILATION_NUM_THREADS",
+    "DEVICE_ARCHITECTURE",
+    "DEVICE_GOPS",
+    "DEVICE_ID",
+    "DEVICE_LUID",
+    "DEVICE_PCI_INFO",
+    "DEVICE_TYPE",
+    "DEVICE_UUID",
+    "EXECUTION_DEVICES",
+    "EXECUTION_MODE_HINT",
+    "FULL_DEVICE_NAME",
+    "INFERENCE_PRECISION_HINT",
+    "LOG_LEVEL",
+    "MODEL_PRIORITY",
+    "MODEL_PTR",
+    "NPU_BYPASS_UMD_CACHING",
+    "NPU_COMPILATION_MODE_PARAMS",
+    "NPU_COMPILER_DYNAMIC_QUANTIZATION",
+    "NPU_COMPILER_TYPE",
+    "NPU_COMPILER_VERSION",
+    "NPU_DEFER_WEIGHTS_LOAD",
+    "NPU_DEVICE_ALLOC_MEM_SIZE",
+    "NPU_DEVICE_TOTAL_MEM_SIZE",
+    "NPU_DISABLE_IDLE_MEMORY_PRUNING",
+    "NPU_DRIVER_VERSION",
+    "NPU_MAX_TILES",
+    "NPU_PLATFORM",
+    "NPU_QDQ_OPTIMIZATION",
+    "NPU_QDQ_OPTIMIZATION_AGGRESSIVE",
+    "NPU_RUN_INFERENCES_SEQUENTIALLY",
+    "NPU_TILES",
+    "NPU_TURBO",
+    "NUM_STREAMS",
+    "OPTIMAL_NUMBER_OF_INFER_REQUESTS",
+    "OPTIMIZATION_CAPABILITIES",
+    "PERFORMANCE_HINT",
+    "PERFORMANCE_HINT_NUM_REQUESTS",
+    "PERF_COUNT",
+    "RANGE_FOR_ASYNC_INFER_REQUESTS",
+    "RANGE_FOR_STREAMS",
+    "SUPPORTED_PROPERTIES",
+    "WEIGHTS_PATH",
+    "WORKLOAD_TYPE"
+  ],
+  "packages": {
+    "cats-npu": "0.1.0",
+    "colorama": "0.4.6",
+    "contourpy": "1.3.3",
+    "cycler": "0.12.1",
+    "fonttools": "4.69.1",
+    "iniconfig": "2.3.1",
+    "kiwisolver": "1.5.1",
+    "matplotlib": "3.11.2",
+    "numpy": "2.4.6",
+    "openvino": "2026.4.1",
+    "openvino-telemetry": "2025.2.0",
+    "packaging": "26.3",
+    "pillow": "13.0.0",
+    "pip": "22.3",
+    "pluggy": "1.7.0",
+    "psutil": "7.2.2",
+    "Pygments": "2.21.0",
+    "pyparsing": "3.3.4",
+    "pytest": "9.1.1",
+    "python-dateutil": "4.0.0",
+    "setuptools": "65.5.0",
+    "tzdata": "2026.6"
+  },
+  "variables": {
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONNOUSERSITE": "1",
+    "PYTHONPATH": "$ROOT\\src",
+    "TEMP": "$ROOT\\.cache-phase14\\2026.4.1\\17832\\1797687100096754700",
+    "TMP": "$ROOT\\.cache-phase14\\2026.4.1\\17832\\1797687100096754700",
+    "XDG_CACHE_HOME": "$ROOT\\.cache-phase14\\2026.4.1\\17832\\1797687100096754700"
+  },
+  "loaded": {
+    ".venv-phase14-2026.4.1/Lib/site-packages/openvino/_pyopenvino.cp311-win_amd64.pyd": "0b11eb634fb9f1455ed48b5977ddae6e3aac8ea8071b075e91869677b9984b87",
+    ".venv-phase14-2026.4.1/Lib/site-packages/openvino/libs/openvino.dll": "d542bb3374854d3c3e62084d93d0bdd6743be10d3ce06af8d3f65d41f0cb0107",
+    ".venv-phase14-2026.4.1/Lib/site-packages/openvino/libs/openvino_auto_batch_plugin.dll": "9251b4f335c3659d5d189b39363b2513f70e92e06a362c52a18f1bf658faf8af",
+    ".venv-phase14-2026.4.1/Lib/site-packages/openvino/libs/openvino_auto_plugin.dll": "2265d8451333b82ea6167ae98fd3a682f7b9685d7f71023a35d2ad0e5296d399",
+    ".venv-phase14-2026.4.1/Lib/site-packages/openvino/libs/openvino_hetero_plugin.dll": "41ca1a695dbba47c568abdbe1c6478d974a3676266fd66e8a361bbabe0c4d761",
+    ".venv-phase14-2026.4.1/Lib/site-packages/openvino/libs/openvino_intel_cpu_plugin.dll": "d0588502ba538e76b77c4bb17c469be25c3eb4200fcff2ef8c6d85d6ba60d49e",
+    ".venv-phase14-2026.4.1/Lib/site-packages/openvino/libs/openvino_intel_gpu_plugin.dll": "cc59d98e56dd61b166c4a99268ae3b36afb3d6f95c69d7b9fd07a9d6e29fa0bf",
+    ".venv-phase14-2026.4.1/Lib/site-packages/openvino/libs/openvino_intel_npu_plugin.dll": "8989df6f41b709a5b6f7a3c4f13c96877b91366767346350a89c1a6b0e30fb75",
+    "C:/Windows/System32/DriverStore/FileRepository/npu.inf_amd64_597e96d1fdad31a4/npu_level_zero_umd.dll": "6a3ce11595a942e1e9bafc5b693a22ed304ea2451546607c11314b14f0755699",
+    "C:/Windows/System32/DriverStore/FileRepository/npu.inf_amd64_597e96d1fdad31a4/openvino_intel_npu_compiler_loader.dll": "8df6d149c80841d6eaeb78acb526530823992f1fd7916451da40f480b9cb5162"
+  }
+}

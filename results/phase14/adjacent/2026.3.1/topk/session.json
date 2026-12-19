@@ -1,0 +1,392 @@
+{
+  "version": "2026.3.1",
+  "session": "topk",
+  "graphs": {
+    "direct": {
+      "request": {
+        "NPU_COMPILER_TYPE": "PLUGIN",
+        "NPU_COMPILATION_MODE_PARAMS": "compute-layers-with-higher-precision=TopK"
+      },
+      "start": "2026-12-19T13:31:52.887280+00:00",
+      "ops": [
+        {
+          "op": "Parameter",
+          "name": "scores",
+          "attributes": {
+            "shape": "[63487, 2]",
+            "element_type": "f16"
+          },
+          "ports": [
+            [
+              "<Type: 'float16'>",
+              "[63487,2]"
+            ]
+          ]
+        },
+        {
+          "op": "Constant",
+          "name": "Constant_2",
+          "attributes": {
+            "element_type": "i64",
+            "shape": "[]"
+          },
+          "ports": [
+            [
+              "<Type: 'int64_t'>",
+              "[]"
+            ]
+          ]
+        },
+        {
+          "op": "TopK",
+          "name": "TopK_3",
+          "attributes": {
+            "axis": "-1",
+            "mode": "max",
+            "sort": "value",
+            "index_element_type": "i32",
+            "stable": "True"
+          },
+          "ports": [
+            [
+              "<Type: 'float16'>",
+              "[63487,1]"
+            ],
+            [
+              "<Type: 'int32_t'>",
+              "[63487,1]"
+            ]
+          ]
+        },
+        {
+          "op": "Result",
+          "name": "Result_5",
+          "attributes": {},
+          "ports": [
+            [
+              "<Type: 'int32_t'>",
+              "[63487,1]"
+            ]
+          ]
+        },
+        {
+          "op": "Result",
+          "name": "Result_4",
+          "attributes": {},
+          "ports": [
+            [
+              "<Type: 'float16'>",
+              "[63487,1]"
+            ]
+          ]
+        }
+      ],
+      "NPU": {
+        "devices": [
+          "NPU"
+        ],
+        "properties": {
+          "NPU_COMPILER_TYPE": "CompilerType.PLUGIN",
+          "NPU_COMPILER_VERSION": "524290",
+          "LOADED_FROM_CACHE": "False",
+          "NPU_PLATFORM": "3720",
+          "INFERENCE_PRECISION_HINT": "<Type: 'float16'>",
+          "EXECUTION_MODE_HINT": "ExecutionMode.PERFORMANCE",
+          "NPU_COMPILATION_MODE_PARAMS": "compute-layers-with-higher-precision=TopK",
+          "SUPPORTED_PROPERTIES": "{'CACHE_ENCRYPTION_CALLBACKS': 'WO', 'CACHE_MODE': 'RO', 'COMPILATION_NUM_THREADS': 'RO', 'EXECUTION_DEVICES': 'RO', 'EXECUTION_MODE_HINT': 'RO', 'INFERENCE_PRECISION_HINT': 'RO', 'LOADED_FROM_CACHE': 'RO', 'LOG_LEVEL': 'RO', 'MODEL_PRIORITY': 'RW', 'MODEL_PTR': 'RO', 'NETWORK_NAME': 'RO', 'NPU_COMPILATION_MODE_PARAMS': 'RO', 'NPU_COMPILER_TYPE': 'RO', 'NPU_COMPILER_VERSION': 'RO', 'NPU_PLATFORM': 'RO', 'OPTIMAL_NUMBER_OF_INFER_REQUESTS': 'RO', 'PERFORMANCE_HINT': 'RO', 'PERFORMANCE_HINT_NUM_REQUESTS': 'RO', 'RUNTIME_REQUIREMENTS': 'RO', 'SUPPORTED_PROPERTIES': 'RO', 'WORKLOAD_TYPE': 'RW'}"
+        },
+        "runtime_ops": [
+          {
+            "op": "Parameter",
+            "name": "Parameter_21",
+            "attributes": {
+              "shape": "[63487, 2]",
+              "element_type": "f16"
+            },
+            "ports": [
+              [
+                "<Type: 'float16'>",
+                "[63487,2]"
+              ]
+            ]
+          },
+          {
+            "op": "Constant",
+            "name": "Constant_24",
+            "attributes": {
+              "element_type": "i32",
+              "shape": "[63487, 1]"
+            },
+            "ports": [
+              [
+                "<Type: 'int32_t'>",
+                "[63487,1]"
+              ]
+            ]
+          },
+          {
+            "op": "Result",
+            "name": "Result_5",
+            "attributes": {},
+            "ports": [
+              [
+                "<Type: 'int32_t'>",
+                "[63487,1]"
+              ]
+            ]
+          },
+          {
+            "op": "Constant",
+            "name": "Constant_22",
+            "attributes": {
+              "element_type": "f16",
+              "shape": "[63487, 1]"
+            },
+            "ports": [
+              [
+                "<Type: 'float16'>",
+                "[63487,1]"
+              ]
+            ]
+          },
+          {
+            "op": "Result",
+            "name": "Result_4",
+            "attributes": {},
+            "ports": [
+              [
+                "<Type: 'float16'>",
+                "[63487,1]"
+              ]
+            ]
+          }
+        ],
+        "warnings": []
+      },
+      "CPU": {
+        "devices": [
+          "CPU"
+        ],
+        "warnings": []
+      },
+      "exports": {
+        "results/phase14/graph_diagnostics/2026.3.1/topk/direct/model.bin": "7c9fa136d4413fa6173637e883b6998d32e1d675f88cddff9dcbcf331820f4b8",
+        "results/phase14/graph_diagnostics/2026.3.1/topk/direct/model.xml": "54f97d64a84b47fcd85cc5325238e5e78c6ec5b9336805735ab1e69bc501ddd1",
+        "results/phase14/graph_diagnostics/2026.3.1/topk/direct/runtime.bin": "6ddfb491066e5ac4452eacb053689c3ce61cd8838c0c0e94ab1db5d7c0bc0eb9",
+        "results/phase14/graph_diagnostics/2026.3.1/topk/direct/runtime.xml": "e75d7436ad5d028aab8cfda0afa7548776af976b0a8baf3e7a3424ee3c18de7b"
+      },
+      "end": "2026-12-19T13:31:53.022499+00:00"
+    },
+    "promote": {
+      "request": {
+        "NPU_COMPILER_TYPE": "PLUGIN",
+        "NPU_COMPILATION_MODE_PARAMS": "compute-layers-with-higher-precision=TopK"
+      },
+      "start": "2026-12-19T13:31:53.044533+00:00",
+      "ops": [
+        {
+          "op": "Parameter",
+          "name": "scores",
+          "attributes": {
+            "shape": "[63487, 2]",
+            "element_type": "f16"
+          },
+          "ports": [
+            [
+              "<Type: 'float16'>",
+              "[63487,2]"
+            ]
+          ]
+        },
+        {
+          "op": "Convert",
+          "name": "Convert_5338",
+          "attributes": {
+            "destination_type": "f32"
+          },
+          "ports": [
+            [
+              "<Type: 'float32'>",
+              "[63487,2]"
+            ]
+          ]
+        },
+        {
+          "op": "Constant",
+          "name": "Constant_5339",
+          "attributes": {
+            "element_type": "i64",
+            "shape": "[]"
+          },
+          "ports": [
+            [
+              "<Type: 'int64_t'>",
+              "[]"
+            ]
+          ]
+        },
+        {
+          "op": "TopK",
+          "name": "TopK_5340",
+          "attributes": {
+            "axis": "-1",
+            "mode": "max",
+            "sort": "value",
+            "index_element_type": "i32",
+            "stable": "True"
+          },
+          "ports": [
+            [
+              "<Type: 'float32'>",
+              "[63487,1]"
+            ],
+            [
+              "<Type: 'int32_t'>",
+              "[63487,1]"
+            ]
+          ]
+        },
+        {
+          "op": "Result",
+          "name": "Result_5342",
+          "attributes": {},
+          "ports": [
+            [
+              "<Type: 'int32_t'>",
+              "[63487,1]"
+            ]
+          ]
+        },
+        {
+          "op": "Result",
+          "name": "Result_5341",
+          "attributes": {},
+          "ports": [
+            [
+              "<Type: 'float32'>",
+              "[63487,1]"
+            ]
+          ]
+        }
+      ],
+      "NPU": {
+        "devices": [
+          "NPU"
+        ],
+        "properties": {
+          "NPU_COMPILER_TYPE": "CompilerType.PLUGIN",
+          "NPU_COMPILER_VERSION": "524290",
+          "LOADED_FROM_CACHE": "False",
+          "NPU_PLATFORM": "3720",
+          "INFERENCE_PRECISION_HINT": "<Type: 'float16'>",
+          "EXECUTION_MODE_HINT": "ExecutionMode.PERFORMANCE",
+          "NPU_COMPILATION_MODE_PARAMS": "compute-layers-with-higher-precision=TopK",
+          "SUPPORTED_PROPERTIES": "{'CACHE_ENCRYPTION_CALLBACKS': 'WO', 'CACHE_MODE': 'RO', 'COMPILATION_NUM_THREADS': 'RO', 'EXECUTION_DEVICES': 'RO', 'EXECUTION_MODE_HINT': 'RO', 'INFERENCE_PRECISION_HINT': 'RO', 'LOADED_FROM_CACHE': 'RO', 'LOG_LEVEL': 'RO', 'MODEL_PRIORITY': 'RW', 'MODEL_PTR': 'RO', 'NETWORK_NAME': 'RO', 'NPU_COMPILATION_MODE_PARAMS': 'RO', 'NPU_COMPILER_TYPE': 'RO', 'NPU_COMPILER_VERSION': 'RO', 'NPU_PLATFORM': 'RO', 'OPTIMAL_NUMBER_OF_INFER_REQUESTS': 'RO', 'PERFORMANCE_HINT': 'RO', 'PERFORMANCE_HINT_NUM_REQUESTS': 'RO', 'RUNTIME_REQUIREMENTS': 'RO', 'SUPPORTED_PROPERTIES': 'RO', 'WORKLOAD_TYPE': 'RW'}"
+        },
+        "runtime_ops": [
+          {
+            "op": "Parameter",
+            "name": "Parameter_5360",
+            "attributes": {
+              "shape": "[63487, 2]",
+              "element_type": "f16"
+            },
+            "ports": [
+              [
+                "<Type: 'float16'>",
+                "[63487,2]"
+              ]
+            ]
+          },
+          {
+            "op": "Constant",
+            "name": "Constant_5363",
+            "attributes": {
+              "element_type": "i32",
+              "shape": "[63487, 1]"
+            },
+            "ports": [
+              [
+                "<Type: 'int32_t'>",
+                "[63487,1]"
+              ]
+            ]
+          },
+          {
+            "op": "Result",
+            "name": "Result_5342",
+            "attributes": {},
+            "ports": [
+              [
+                "<Type: 'int32_t'>",
+                "[63487,1]"
+              ]
+            ]
+          },
+          {
+            "op": "Constant",
+            "name": "Constant_5361",
+            "attributes": {
+              "element_type": "f32",
+              "shape": "[63487, 1]"
+            },
+            "ports": [
+              [
+                "<Type: 'float32'>",
+                "[63487,1]"
+              ]
+            ]
+          },
+          {
+            "op": "Result",
+            "name": "Result_5341",
+            "attributes": {},
+            "ports": [
+              [
+                "<Type: 'float32'>",
+                "[63487,1]"
+              ]
+            ]
+          }
+        ],
+        "warnings": []
+      },
+      "CPU": {
+        "devices": [
+          "CPU"
+        ],
+        "warnings": []
+      },
+      "exports": {
+        "results/phase14/graph_diagnostics/2026.3.1/topk/promote/model.bin": "7c9fa136d4413fa6173637e883b6998d32e1d675f88cddff9dcbcf331820f4b8",
+        "results/phase14/graph_diagnostics/2026.3.1/topk/promote/model.xml": "801b0acc6b06be7a709722755c353e1d22482eeef536efde73d7fa3a633e48dc",
+        "results/phase14/graph_diagnostics/2026.3.1/topk/promote/runtime.bin": "a0e376a45dab587588248be1735a34b4b9804fc280cd1e8c4a609fc71c2a67d0",
+        "results/phase14/graph_diagnostics/2026.3.1/topk/promote/runtime.xml": "3c0aedd66f2fe4033a7a1b3751356e794885b8fad5587dda26974dccecf94dd8"
+      },
+      "end": "2026-12-19T13:31:53.156988+00:00"
+    }
+  },
+  "freeze": "1133dca89a1f5c841dd30603d120908b7f964fc4d46563e3beda35e8eef47274",
+  "end": "2026-12-19T13:31:53.209285+00:00",
+  "power": {
+    "ac_connected": true,
+    "battery_percent": 100,
+    "battery_saver": false,
+    "power_plan": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)"
+  },
+  "loaded": {
+    ".venv-phase14-2026.3.1/Lib/site-packages/openvino/_pyopenvino.cp311-win_amd64.pyd": "a16a7b407b6e0dd8e3deaa65497dcdc90e918b630562db3c779be317add64efb",
+    ".venv-phase14-2026.3.1/Lib/site-packages/openvino/libs/openvino.dll": "54a252ddafe9adb4edb9397ca4970f1ed8d69b92729728d94ed739a3b4beffee",
+    ".venv-phase14-2026.3.1/Lib/site-packages/openvino/libs/openvino_auto_batch_plugin.dll": "62c88991b5b886ffadd42b82f5b8244fbd762d3ba8203bff6a1387ef95808114",
+    ".venv-phase14-2026.3.1/Lib/site-packages/openvino/libs/openvino_auto_plugin.dll": "6d5bd3f93b9d3304432484998ceef65730c7a6cf2830459ab6a6c744d37d9659",
+    ".venv-phase14-2026.3.1/Lib/site-packages/openvino/libs/openvino_hetero_plugin.dll": "dfba837c7b9d82c0b4643b55e037f8fd07ec7ef193770e952e8c4952b0dcd0fa",
+    ".venv-phase14-2026.3.1/Lib/site-packages/openvino/libs/openvino_intel_cpu_plugin.dll": "044c16eb67f8699383e3a3a9fd6e727ec57ee9cc6d8992b9f2ab1f3c97c251ad",
+    ".venv-phase14-2026.3.1/Lib/site-packages/openvino/libs/openvino_intel_gpu_plugin.dll": "c689c9230577561c58e14c880a820622573be31d3007f866b3cdc0b0acaaea01",
+    ".venv-phase14-2026.3.1/Lib/site-packages/openvino/libs/openvino_intel_npu_compiler.dll": "50fec4cb1c7f4939142c72c9531b1403764fc16e0b01c63158bb643e0f98c0cb",
+    ".venv-phase14-2026.3.1/Lib/site-packages/openvino/libs/openvino_intel_npu_compiler_loader.dll": "6f91df4a38d74f13d4a89e354b972c35bc4931f732a10730bb0713272ae8f95d",
+    ".venv-phase14-2026.3.1/Lib/site-packages/openvino/libs/openvino_intel_npu_plugin.dll": "b8037892e4e5d70894261a0ce9188bff9d644c594c7bbc54f9151a33840e3a66",
+    "C:/Windows/System32/DriverStore/FileRepository/npu.inf_amd64_597e96d1fdad31a4/npu_level_zero_umd.dll": "6a3ce11595a942e1e9bafc5b693a22ed304ea2451546607c11314b14f0755699",
+    "C:/Windows/System32/DriverStore/FileRepository/npu.inf_amd64_597e96d1fdad31a4/openvino_intel_npu_compiler_loader.dll": "8df6d149c80841d6eaeb78acb526530823992f1fd7916451da40f480b9cb5162"
+  },
+  "signatures": 2
+}
