@@ -1,0 +1,251 @@
+{
+  "schedule": [
+    [
+      1,
+      "2026.4.1"
+    ],
+    [
+      1,
+      "2026.3.1"
+    ],
+    [
+      1,
+      "2026.2.1"
+    ],
+    [
+      2,
+      "2026.4.1"
+    ],
+    [
+      2,
+      "2026.2.1"
+    ],
+    [
+      2,
+      "2026.3.1"
+    ],
+    [
+      3,
+      "2026.3.1"
+    ],
+    [
+      3,
+      "2026.4.1"
+    ],
+    [
+      3,
+      "2026.2.1"
+    ],
+    [
+      4,
+      "2026.3.1"
+    ],
+    [
+      4,
+      "2026.2.1"
+    ],
+    [
+      4,
+      "2026.4.1"
+    ],
+    [
+      5,
+      "2026.2.1"
+    ],
+    [
+      5,
+      "2026.4.1"
+    ],
+    [
+      5,
+      "2026.3.1"
+    ],
+    [
+      6,
+      "2026.2.1"
+    ],
+    [
+      6,
+      "2026.3.1"
+    ],
+    [
+      6,
+      "2026.4.1"
+    ],
+    [
+      7,
+      "2026.4.1"
+    ],
+    [
+      7,
+      "2026.3.1"
+    ],
+    [
+      7,
+      "2026.2.1"
+    ],
+    [
+      8,
+      "2026.4.1"
+    ],
+    [
+      8,
+      "2026.2.1"
+    ],
+    [
+      8,
+      "2026.3.1"
+    ],
+    [
+      9,
+      "2026.3.1"
+    ],
+    [
+      9,
+      "2026.4.1"
+    ],
+    [
+      9,
+      "2026.2.1"
+    ],
+    [
+      10,
+      "2026.3.1"
+    ],
+    [
+      10,
+      "2026.2.1"
+    ],
+    [
+      10,
+      "2026.4.1"
+    ],
+    [
+      11,
+      "2026.2.1"
+    ],
+    [
+      11,
+      "2026.4.1"
+    ],
+    [
+      11,
+      "2026.3.1"
+    ],
+    [
+      12,
+      "2026.2.1"
+    ],
+    [
+      12,
+      "2026.3.1"
+    ],
+    [
+      12,
+      "2026.4.1"
+    ]
+  ],
+  "queries": [
+    {
+      "dataset": "sift",
+      "query_id": "4337",
+      "n": 1000000,
+      "path": "results/phase13/inputs/sift_q4337.npy",
+      "sha256": "5ceae8fee4c501d8e5c4e27693374dc67654ccc6033a37b8a1c47fc37c1cb069",
+      "score_bytes_sha256": "c8de7bc4306e93665f0cfafad6d35b1c0a2e4c58f364222a2ba9e17a7cbc6f7c",
+      "metric": "(-squared_L2)/(128*255^2), then FP16"
+    },
+    {
+      "dataset": "sift",
+      "query_id": "3620",
+      "n": 1000000,
+      "path": "results/phase13/inputs/sift_q3620.npy",
+      "sha256": "a0392b1857edd1196d1d341dde0a2b69e698faaa6bd83bd0b8e2f4672e989edd",
+      "score_bytes_sha256": "ffd9056b62aa65d4e40caadf6df5050297acf516595c7f141860a1132dc194cd",
+      "metric": "(-squared_L2)/(128*255^2), then FP16"
+    },
+    {
+      "dataset": "sift",
+      "query_id": "701",
+      "n": 1000000,
+      "path": "results/phase13/inputs/sift_q701.npy",
+      "sha256": "a8c01c34435b4faaf2e02f914ddcc2b798c3763d14a77e1d12f48d01f9d26b26",
+      "score_bytes_sha256": "df741ab7892ef0ea1fa9e56a6c85e47ccbdc261953ecd23df9efbdfeaa3e883e",
+      "metric": "(-squared_L2)/(128*255^2), then FP16"
+    },
+    {
+      "dataset": "sift",
+      "query_id": "3111",
+      "n": 1000000,
+      "path": "results/phase13/inputs/sift_q3111.npy",
+      "sha256": "926f20a2f81183d697e3e54119fec29a601316b127fbeda977fff45bd9742c1d",
+      "score_bytes_sha256": "821fbfb55fe3f1b8e50f56340cd2847c27698924e55ce27c7a5c7a55379f608c",
+      "metric": "(-squared_L2)/(128*255^2), then FP16"
+    },
+    {
+      "dataset": "sift",
+      "query_id": "2262",
+      "n": 1000000,
+      "path": "results/phase13/inputs/sift_q2262.npy",
+      "sha256": "9e54a0b5eed3ba2a106e0b9c5b35b83207f45e93274cfb31258d0d6d223f7e4f",
+      "score_bytes_sha256": "019d0b90fc1ba2880788496f21059357ca24d93ea2fba2fc8483c8c9fca50c09",
+      "metric": "(-squared_L2)/(128*255^2), then FP16"
+    },
+    {
+      "dataset": "sift",
+      "query_id": "8005",
+      "n": 1000000,
+      "path": "results/phase13/inputs/sift_q8005.npy",
+      "sha256": "1a112031e9b3060a60a651c1f93fa45cb47ce5c1b33683599127e6363acceac3",
+      "score_bytes_sha256": "821409f6a0dd2fda0ae8b02580ab636de3aa9104fcfa863ac48b0e4f0ba0bcb4",
+      "metric": "(-squared_L2)/(128*255^2), then FP16"
+    },
+    {
+      "dataset": "sift",
+      "query_id": "2526",
+      "n": 1000000,
+      "path": "results/phase13/inputs/sift_q2526.npy",
+      "sha256": "38328b05df0624c1da0dddb27e282f57dbb812ab4a869bd59c8463cd7dba677a",
+      "score_bytes_sha256": "14c3baff28778752fbd1141c6026ddf20006fdd3311c6749c9696f2810590a5d",
+      "metric": "(-squared_L2)/(128*255^2), then FP16"
+    },
+    {
+      "dataset": "sift",
+      "query_id": "5971",
+      "n": 1000000,
+      "path": "results/phase13/inputs/sift_q5971.npy",
+      "sha256": "ef0cef8b5f6b2dca393e10dc781cd33d272d7af63a9717c0f3074d1b3c332750",
+      "score_bytes_sha256": "adbe5961302c078f03d176cb6e895af30d9efaf4d021f737313e9b0dfdc93a3e",
+      "metric": "(-squared_L2)/(128*255^2), then FP16"
+    }
+  ],
+  "methods": [
+    "fp32",
+    "int32",
+    "fp16_static",
+    "native_npu",
+    "cpp",
+    "cuda"
+  ],
+  "k": 10,
+  "w": 256,
+  "n": 1000000,
+  "seed_base": 1300000,
+  "repetitions": 6,
+  "warmups": 2,
+  "idle": 10,
+  "bootstrap": 50000,
+  "seed": 141414,
+  "files": {
+    "docs/PHASE14_PERFORMANCE_PROTOCOL.md": "5f58d5f32db43d413d29118c5feda427c054fd12c86aa759be1941497a87d066",
+    "results/phase13/protocol.json": "52f60488955557d374d94372b145e6f25ef0fba3966d366631107eeb596416fe",
+    "results/phase14/freeze.json": "1133dca89a1f5c841dd30603d120908b7f964fc4d46563e3beda35e8eef47274",
+    "results/phase14/performance/2026.2.1/control_smoke.json": "5637500fb7671baec74526f81a9bd2622860d5fcb28b0b97202347079d806ffd",
+    "results/phase14/performance/2026.3.1/control_smoke.json": "9d42c31f95a420b34c5cae296f0ec61a0f5e8cf9f4974038b206a295a60795ea",
+    "results/phase14/performance/2026.4.1/control_smoke.json": "7cd0479e316cd91bf9b7bd3b80b640a19ce52a0f7ed2d96a8bf130509a8804f4",
+    "results/phase14/performance/controls.json": "717eb18961cdf913399ba73232e1bd84cb00d60447b5693896c0a65ad59e0ad6",
+    "scripts/evaluate_precision_repair.py": "06a3cd7286a6e9ae11d44082c4581f92c55ff9eda68103b362a9d75098232cd5",
+    "scripts/phase14_latency.py": "886549e8f0894326a53bae23cf0033f9753fb4ce85ec795261098b6047ae5e90",
+    "scripts/phase14_performance.py": "acbd07134d734c4564800dd5fd8d58e68e05adbb0973723958e6c7b4c761f735"
+  }
+}
