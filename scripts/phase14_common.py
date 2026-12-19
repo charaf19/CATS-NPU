@@ -82,11 +82,11 @@ def placement(executable,device):
 def check(a,name,k,v,i):
     x=source(a,name)
     t=reference(a,k)
-    structural=(v.shape==i.shape==(1,k) and np.issubdtype(i.dtype,np.integer)
+    structural=(v.shape==(1,k) and i.shape==(1,1,k) and np.issubdtype(i.dtype,np.integer)
                 and len(np.unique(i))==k and np.all((i>=0)&(i<len(a))))
     if not structural:
         return dict.fromkeys(FIELDS,False)
-    ids=i[0]
+    ids=i[0,0]
     scores=a[ids]
     cutoff=a[t[-1]]
     checks=dict(structure=True,

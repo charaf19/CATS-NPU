@@ -1,0 +1,110 @@
+{
+  "fp16_CPU": {
+    "structure": true,
+    "membership": true,
+    "values": true,
+    "stable": true,
+    "returned_sorted": true,
+    "source_sorted": true,
+    "complete": true
+  },
+  "fp16_NPU": {
+    "structure": true,
+    "membership": true,
+    "values": true,
+    "stable": true,
+    "returned_sorted": true,
+    "source_sorted": true,
+    "complete": true
+  },
+  "promotion_CPU": {
+    "structure": true,
+    "membership": true,
+    "values": true,
+    "stable": true,
+    "returned_sorted": true,
+    "source_sorted": true,
+    "complete": true
+  },
+  "promotion_NPU": {
+    "structure": true,
+    "membership": true,
+    "values": true,
+    "stable": true,
+    "returned_sorted": true,
+    "source_sorted": true,
+    "complete": true
+  },
+  "topk_CPU": {
+    "structure": true,
+    "membership": true,
+    "values": true,
+    "stable": true,
+    "returned_sorted": true,
+    "source_sorted": true,
+    "complete": true
+  },
+  "topk_NPU": {
+    "structure": true,
+    "membership": true,
+    "values": true,
+    "stable": true,
+    "returned_sorted": true,
+    "source_sorted": true,
+    "complete": true
+  },
+  "reshape_CPU": {
+    "structure": true,
+    "membership": true,
+    "values": true,
+    "stable": true,
+    "returned_sorted": true,
+    "source_sorted": true,
+    "complete": true
+  },
+  "reshape_NPU": {
+    "structure": true,
+    "membership": true,
+    "values": true,
+    "stable": true,
+    "returned_sorted": true,
+    "source_sorted": true,
+    "complete": true
+  },
+  "combined_CPU": {
+    "structure": true,
+    "membership": true,
+    "values": true,
+    "stable": true,
+    "returned_sorted": true,
+    "source_sorted": true,
+    "complete": true
+  },
+  "combined_NPU": {
+    "structure": true,
+    "membership": true,
+    "values": true,
+    "stable": true,
+    "returned_sorted": true,
+    "source_sorted": true,
+    "complete": true
+  },
+  "int32_CPU": {
+    "structure": true,
+    "membership": true,
+    "values": true,
+    "stable": true,
+    "returned_sorted": true,
+    "source_sorted": true,
+    "complete": true
+  },
+  "int32_NPU": {
+    "structure": true,
+    "membership": true,
+    "values": true,
+    "stable": true,
+    "returned_sorted": true,
+    "source_sorted": true,
+    "complete": true
+  }
+}

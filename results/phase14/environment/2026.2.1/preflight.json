@@ -1,0 +1,700 @@
+{
+  "utc": "2026-12-19T13:24:27.572178+00:00",
+  "pid": 12864,
+  "git": "a2d49b5758903ad1a50a0053ad8983ef435fea73",
+  "python": "3.11.0 (main, Oct 24 2022, 18:26:48) [MSC v.1933 64 bit (AMD64)]",
+  "windows": "10.0.26300",
+  "cpu": "Intel(R) Core(TM) Ultra 7 255H",
+  "npu": {
+    "FULL_DEVICE_NAME": "Intel(R) AI Boost",
+    "DEVICE_ARCHITECTURE": "3720",
+    "NPU_DRIVER_VERSION": "1005540",
+    "NPU_COMPILER_VERSION": "524291"
+  },
+  "power": {
+    "ac_connected": true,
+    "battery_percent": 100,
+    "battery_saver": false,
+    "power_plan": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)"
+  },
+  "devices": [
+    "CPU",
+    "GPU.0",
+    "GPU.1",
+    "NPU"
+  ],
+  "version": "2026.2.1",
+  "build": "2026.2.1-21919-ede283a88e3-releases/2026/2",
+  "location": ".venv-phase14-2026.2.1/Lib/site-packages/openvino/__init__.py",
+  "plugins": {
+    "CPU": {
+      "CPU": [
+        "2026.2.1-21919-ede283a88e3-releases/2026/2",
+        "openvino_intel_cpu_plugin"
+      ]
+    },
+    "NPU": {
+      "NPU": [
+        "2026.2.1-21919-ede283a88e3-releases/2026/2",
+        "openvino_intel_npu_plugin"
+      ]
+    }
+  },
+  "properties": [
+    "AVAILABLE_DEVICES",
+    "CACHE_DIR",
+    "CACHE_ENCRYPTION_CALLBACKS",
+    "CACHE_MODE",
+    "COMPATIBILITY_CHECK",
+    "COMPILATION_NUM_THREADS",
+    "DEVICE_ARCHITECTURE",
+    "DEVICE_GOPS",
+    "DEVICE_ID",
+    "DEVICE_LUID",
+    "DEVICE_PCI_INFO",
+    "DEVICE_TYPE",
+    "DEVICE_UUID",
+    "ENABLE_CPU_PINNING",
+    "EXECUTION_DEVICES",
+    "EXECUTION_MODE_HINT",
+    "FULL_DEVICE_NAME",
+    "INFERENCE_PRECISION_HINT",
+    "LOG_LEVEL",
+    "MODEL_PRIORITY",
+    "MODEL_PTR",
+    "NPU_BYPASS_UMD_CACHING",
+    "NPU_COMPILATION_MODE_PARAMS",
+    "NPU_COMPILER_DYNAMIC_QUANTIZATION",
+    "NPU_COMPILER_TYPE",
+    "NPU_COMPILER_VERSION",
+    "NPU_DEFER_WEIGHTS_LOAD",
+    "NPU_DEVICE_ALLOC_MEM_SIZE",
+    "NPU_DEVICE_TOTAL_MEM_SIZE",
+    "NPU_DISABLE_IDLE_MEMORY_PRUNING",
+    "NPU_DRIVER_VERSION",
+    "NPU_MAX_TILES",
+    "NPU_PLATFORM",
+    "NPU_QDQ_OPTIMIZATION",
+    "NPU_QDQ_OPTIMIZATION_AGGRESSIVE",
+    "NPU_RUN_INFERENCES_SEQUENTIALLY",
+    "NPU_TILES",
+    "NPU_TURBO",
+    "NUM_STREAMS",
+    "OPTIMAL_NUMBER_OF_INFER_REQUESTS",
+    "OPTIMIZATION_CAPABILITIES",
+    "PERFORMANCE_HINT",
+    "PERFORMANCE_HINT_NUM_REQUESTS",
+    "PERF_COUNT",
+    "RANGE_FOR_ASYNC_INFER_REQUESTS",
+    "RANGE_FOR_STREAMS",
+    "SUPPORTED_PROPERTIES",
+    "WEIGHTS_PATH",
+    "WORKLOAD_TYPE"
+  ],
+  "packages": {
+    "cats-npu": "0.1.0",
+    "colorama": "0.4.6",
+    "contourpy": "1.3.3",
+    "cycler": "0.12.1",
+    "fonttools": "4.69.1",
+    "iniconfig": "2.3.1",
+    "kiwisolver": "1.5.1",
+    "matplotlib": "3.11.2",
+    "numpy": "2.4.6",
+    "openvino": "2026.2.1",
+    "openvino-telemetry": "2025.2.0",
+    "packaging": "26.3",
+    "pillow": "13.0.0",
+    "pip": "22.3",
+    "pluggy": "1.7.0",
+    "psutil": "7.2.2",
+    "Pygments": "2.21.0",
+    "pyparsing": "3.3.4",
+    "pytest": "9.1.1",
+    "python-dateutil": "4.0.0",
+    "setuptools": "65.5.0",
+    "tzdata": "2026.6"
+  },
+  "variables": {
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONNOUSERSITE": "1",
+    "PYTHONPATH": "$ROOT\\src",
+    "TEMP": "$ROOT\\.cache-phase14\\2026.2.1\\12864\\1797686666594698500",
+    "TMP": "$ROOT\\.cache-phase14\\2026.2.1\\12864\\1797686666594698500",
+    "XDG_CACHE_HOME": "$ROOT\\.cache-phase14\\2026.2.1\\12864\\1797686666594698500"
+  },
+  "loaded": {
+    ".venv-phase14-2026.2.1/Lib/site-packages/openvino/_pyopenvino.cp311-win_amd64.pyd": "a2e58decc02bf3304f42efefd87e911fb9aae5baeb0ec0d02f290a4c3f95b288",
+    ".venv-phase14-2026.2.1/Lib/site-packages/openvino/libs/openvino.dll": "7a1f9291900ed976dc72d2deed22d6bd3a2abe90ca567f25d645ae82ec1b2195",
+    ".venv-phase14-2026.2.1/Lib/site-packages/openvino/libs/openvino_auto_batch_plugin.dll": "4f56101c48a520c763a15b63e4981710d3bc00dd14883b308fa5d7a78fc8e69f",
+    ".venv-phase14-2026.2.1/Lib/site-packages/openvino/libs/openvino_auto_plugin.dll": "7ee9413c14dc74fb6a72c680a4313a14e8921047d36b4851c7e31067243159a4",
+    ".venv-phase14-2026.2.1/Lib/site-packages/openvino/libs/openvino_hetero_plugin.dll": "6614f40d283ce983b4d130f3eeabb2d0edf258a8ab6c3f2e71e87825b249b95f",
+    ".venv-phase14-2026.2.1/Lib/site-packages/openvino/libs/openvino_intel_cpu_plugin.dll": "bc8a37aea5228c89d6a2e2f0df9ec53547954534332a8f193b4586d7ef738066",
+    ".venv-phase14-2026.2.1/Lib/site-packages/openvino/libs/openvino_intel_gpu_plugin.dll": "d70336a6e40717e835d07bb4802cabd470819b8552d1e4538635fa37746dc34c",
+    ".venv-phase14-2026.2.1/Lib/site-packages/openvino/libs/openvino_intel_npu_compiler_loader.dll": "23ffde3fffaabfd269bd479b7e3c3d6dc50a5ae7a6b81161335ca2097b1c16ef",
+    ".venv-phase14-2026.2.1/Lib/site-packages/openvino/libs/openvino_intel_npu_plugin.dll": "779565d7d4b12d4a42e005903cedd4cedd8945181e7e317ca1a26fb424dc78c9",
+    "C:/Windows/System32/DriverStore/FileRepository/npu.inf_amd64_597e96d1fdad31a4/npu_level_zero_umd.dll": "6a3ce11595a942e1e9bafc5b693a22ed304ea2451546607c11314b14f0755699",
+    "C:/Windows/System32/DriverStore/FileRepository/npu.inf_amd64_597e96d1fdad31a4/openvino_intel_npu_compiler_loader.dll": "8df6d149c80841d6eaeb78acb526530823992f1fd7916451da40f480b9cb5162"
+  },
+  "wheels": {
+    "openvino": {
+      "url": "https://files.pythonhosted.org/packages/7e/a6/0b7104491b55b31596cfc2228f7b4b4469ab6e01d12e30795eebd94d13ed/openvino-2026.2.1-21919-cp311-cp311-win_amd64.whl",
+      "archive_info": {
+        "hash": "sha256=a3c775db07981aa1d995f0fe587a4bc5384dcbda9c1fecdfad9bb6f20f340782"
+      }
+    },
+    "numpy": {
+      "url": "https://files.pythonhosted.org/packages/c5/31/7fc6239c12bce7e931463251cca4426c465e1876ba3cc785402ef4dd8f4e/numpy-2.4.6-cp311-cp311-win_amd64.whl",
+      "archive_info": {
+        "hash": "sha256=1e254a00cdf42b1e4d5b3d68d33af63268d41340d8885df2ab6470f2e1500147"
+      }
+    },
+    "openvino-telemetry": {
+      "url": "https://files.pythonhosted.org/packages/3b/ac/5ab0ca0aa269ad3c73f7bfc3801b10e5f56f75a31bf68c1ae8bd51cf70a4/openvino_telemetry-2025.2.0-py3-none-any.whl",
+      "archive_info": {
+        "hash": "sha256=bcb667e83a44f202ecf4cfa49281715c6d7e21499daec04ff853b7f964833599"
+      }
+    },
+    "packaging": {
+      "url": "https://files.pythonhosted.org/packages/63/34/ba1c580383c9eada3711951fef0795c80b829a078d72188184bcab9dd527/packaging-26.3-py3-none-any.whl",
+      "archive_info": {
+        "hash": "sha256=d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c"
+      }
+    },
+    "pytest": {
+      "url": "https://files.pythonhosted.org/packages/24/25/1de2678b631f5a49215c6c96fff41ba892b0a34df68d6d80292b1b48aa7f/pytest-9.1.1-py3-none-any.whl",
+      "archive_info": {
+        "hash": "sha256=37a86b45efb9a47a61a36449063e8e18d0cab3161329fc099eb21783169c4f0c"
+      }
+    },
+    "matplotlib": {
+      "url": "https://files.pythonhosted.org/packages/66/54/91fe3fdfa29100b4668cbf9721577a10acde6e009694618230e4e7a97527/matplotlib-3.11.2-cp311-cp311-win_amd64.whl",
+      "archive_info": {
+        "hash": "sha256=a24d5fd36e4f0e742c3851dcd20810e56a95633a342e4bf6cb591c678e8fe61f"
+      }
+    },
+    "psutil": {
+      "url": "https://files.pythonhosted.org/packages/b4/90/e2159492b5426be0c1fef7acba807a03511f97c5f86b3caeda6ad92351a7/psutil-7.2.2-cp37-abi3-win_amd64.whl",
+      "archive_info": {
+        "hash": "sha256=eb7e81434c8d223ec4a219b5fc1c47d0417b12be7ea866e24fb5ad6e84b3d988"
+      }
+    },
+    "colorama": {
+      "url": "https://files.pythonhosted.org/packages/d1/d6/3965ed04c63042e047cb6a3e6ed1a63a35087b6a609aa3a15ed8ac56c221/colorama-0.4.6-py2.py3-none-any.whl",
+      "archive_info": {
+        "hash": "sha256=4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6"
+      }
+    },
+    "contourpy": {
+      "url": "https://files.pythonhosted.org/packages/98/4b/9bd370b004b5c9d8045c6c33cf65bae018b27aca550a3f657cdc99acdbd8/contourpy-1.3.3-cp311-cp311-win_amd64.whl",
+      "archive_info": {
+        "hash": "sha256=3519428f6be58431c56581f1694ba8e50626f2dd550af225f82fb5f5814d2a42"
+      }
+    },
+    "cycler": {
+      "url": "https://files.pythonhosted.org/packages/e7/05/c19819d5e3d95294a6f5947fb9b9629efb316b96de511b418c53d245aae6/cycler-0.12.1-py3-none-any.whl",
+      "archive_info": {
+        "hash": "sha256=85cef7cff222d8644161529808465972e51340599459b8ac3ccbac5a854e0d30"
+      }
+    },
+    "fonttools": {
+      "url": "https://files.pythonhosted.org/packages/b4/cc/75327e90a05b203871a602f014cd0bcdebda1636cbbc1f5fe2e0879e7377/fonttools-4.69.1-cp311-cp311-win_amd64.whl",
+      "archive_info": {
+        "hash": "sha256=0bac72578753c83e902f44be7c881b8b415569da7ce815a192603729ef30eba8"
+      }
+    },
+    "iniconfig": {
+      "url": "https://files.pythonhosted.org/packages/56/43/4ca9e49d27a1fcf6bece6f6aec0ea46bb9112489b93d4b688fb415457bdb/iniconfig-2.3.1-py3-none-any.whl",
+      "archive_info": {
+        "hash": "sha256=9121e2c1fdb355232495be3194c8dfe87ccc2d5dee45947b78e68f499790d7a7"
+      }
+    },
+    "kiwisolver": {
+      "url": "https://files.pythonhosted.org/packages/bf/9f/6f9e489c188200e6fb3193935501894811e8c97577c8ffe9033589bf3521/kiwisolver-1.5.1-cp311-cp311-win_amd64.whl",
+      "archive_info": {
+        "hash": "sha256=1a7587dc335f2c0f5bd577fd0540bd16c66006bdb60f759a1059f025e6c4f071"
+      }
+    },
+    "pillow": {
+      "url": "https://files.pythonhosted.org/packages/7d/f6/6e2d96413e4c9dbec12ea584d9e646d602877d4cce3ea669099f959deac6/pillow-13.0.0-cp311-cp311-win_amd64.whl",
+      "archive_info": {
+        "hash": "sha256=d7710eb676e9bb68965cb045be0d333b4c0d7f9dfbaa7fbf121385b1588683d3"
+      }
+    },
+    "pluggy": {
+      "url": "https://files.pythonhosted.org/packages/40/9e/2b38731e0fc536806f16490e1a12d7f0dc2a1235aa8cc07bcc75416a7daa/pluggy-1.7.0-py3-none-any.whl",
+      "archive_info": {
+        "hash": "sha256=7dd7b0d8832ba3cb632c306926ded123429211b83641b35dc5c41ad2d34f9bec"
+      }
+    },
+    "Pygments": {
+      "url": "https://files.pythonhosted.org/packages/71/46/17f022dd3e953bf20a04a028a21ec746d942f8d2af30fa0f124fa0e6a684/pygments-2.21.0-py3-none-any.whl",
+      "archive_info": {
+        "hash": "sha256=2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9"
+      }
+    },
+    "pyparsing": {
+      "url": "https://files.pythonhosted.org/packages/ec/8b/ce4d6756098c77d74e9a6d7c9c3f705d72c66f9e05f4af7a0305c6a2dbb3/pyparsing-3.3.4-py3-none-any.whl",
+      "archive_info": {
+        "hash": "sha256=908d480b884e4c8418067f47abf4c4a90ac920b2b4e9436d6ca18080337b2dac"
+      }
+    },
+    "python-dateutil": {
+      "url": "https://files.pythonhosted.org/packages/2f/a9/52b89563d154433d79b51ed1eb4842bf7334cb2696891a7fe135618853d7/python_dateutil-4.0.0-py3-none-any.whl",
+      "archive_info": {
+        "hash": "sha256=a5e246f79eb80475e691bf93862cead98decd8a498cf53ba0516fcdc0f50dc1c"
+      }
+    },
+    "tzdata": {
+      "url": "https://files.pythonhosted.org/packages/0a/66/9a06c2227fedfd4919f0eaaa8b94377d9730882a7e4f95823c9a331ab5e1/tzdata-2026.6-py2.py3-none-any.whl",
+      "archive_info": {
+        "hash": "sha256=0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec"
+      }
+    }
+  },
+  "freeze": "cats-npu==0.1.0\ncolorama==0.4.6\ncontourpy==1.3.3\ncycler==0.12.1\nfonttools==4.69.1\niniconfig==2.3.1\nkiwisolver==1.5.1\nmatplotlib==3.11.2\nnumpy==2.4.6\nopenvino==2026.2.1\nopenvino-telemetry==2025.2.0\npackaging==26.3\npillow==13.0.0\npluggy==1.7.0\npsutil==7.2.2\nPygments==2.21.0\npyparsing==3.3.4\npytest==9.1.1\npython-dateutil==4.0.0\ntzdata==2026.6\n",
+  "check": "No broken requirements found.\n",
+  "smoke": {
+    "fp16_CPU": {
+      "devices": [
+        "CPU"
+      ],
+      "ids": [
+        [
+          [
+            2,
+            4,
+            8,
+            10,
+            14
+          ]
+        ]
+      ],
+      "values": [
+        [
+          7.0,
+          7.0,
+          7.0,
+          7.0,
+          7.0
+        ]
+      ],
+      "checks": {
+        "structure": false,
+        "membership": false,
+        "values": false,
+        "stable": false,
+        "returned_sorted": false,
+        "source_sorted": false,
+        "complete": false
+      }
+    },
+    "fp16_NPU": {
+      "devices": [
+        "NPU"
+      ],
+      "ids": [
+        [
+          [
+            2,
+            4,
+            64,
+            68,
+            124
+          ]
+        ]
+      ],
+      "values": [
+        [
+          7.0,
+          7.0,
+          7.0,
+          7.0,
+          7.0
+        ]
+      ],
+      "checks": {
+        "structure": false,
+        "membership": false,
+        "values": false,
+        "stable": false,
+        "returned_sorted": false,
+        "source_sorted": false,
+        "complete": false
+      },
+      "NPU_COMPILER_VERSION": "524289",
+      "NPU_COMPILER_TYPE": "CompilerType.PLUGIN",
+      "LOADED_FROM_CACHE": "False"
+    },
+    "promotion_CPU": {
+      "devices": [
+        "CPU"
+      ],
+      "ids": [
+        [
+          [
+            2,
+            4,
+            8,
+            10,
+            14
+          ]
+        ]
+      ],
+      "values": [
+        [
+          7.0,
+          7.0,
+          7.0,
+          7.0,
+          7.0
+        ]
+      ],
+      "checks": {
+        "structure": false,
+        "membership": false,
+        "values": false,
+        "stable": false,
+        "returned_sorted": false,
+        "source_sorted": false,
+        "complete": false
+      }
+    },
+    "promotion_NPU": {
+      "devices": [
+        "NPU"
+      ],
+      "ids": [
+        [
+          [
+            2,
+            4,
+            64,
+            68,
+            124
+          ]
+        ]
+      ],
+      "values": [
+        [
+          7.0,
+          7.0,
+          7.0,
+          7.0,
+          7.0
+        ]
+      ],
+      "checks": {
+        "structure": false,
+        "membership": false,
+        "values": false,
+        "stable": false,
+        "returned_sorted": false,
+        "source_sorted": false,
+        "complete": false
+      },
+      "NPU_COMPILER_VERSION": "524289",
+      "NPU_COMPILER_TYPE": "CompilerType.PLUGIN",
+      "LOADED_FROM_CACHE": "False"
+    },
+    "topk_CPU": {
+      "devices": [
+        "CPU"
+      ],
+      "ids": [
+        [
+          [
+            2,
+            4,
+            8,
+            10,
+            14
+          ]
+        ]
+      ],
+      "values": [
+        [
+          7.0,
+          7.0,
+          7.0,
+          7.0,
+          7.0
+        ]
+      ],
+      "checks": {
+        "structure": false,
+        "membership": false,
+        "values": false,
+        "stable": false,
+        "returned_sorted": false,
+        "source_sorted": false,
+        "complete": false
+      }
+    },
+    "topk_NPU": {
+      "devices": [
+        "NPU"
+      ],
+      "ids": [
+        [
+          [
+            2,
+            4,
+            64,
+            68,
+            124
+          ]
+        ]
+      ],
+      "values": [
+        [
+          7.0,
+          7.0,
+          7.0,
+          7.0,
+          7.0
+        ]
+      ],
+      "checks": {
+        "structure": false,
+        "membership": false,
+        "values": false,
+        "stable": false,
+        "returned_sorted": false,
+        "source_sorted": false,
+        "complete": false
+      },
+      "NPU_COMPILER_VERSION": "524289",
+      "NPU_COMPILER_TYPE": "CompilerType.PLUGIN",
+      "LOADED_FROM_CACHE": "False"
+    },
+    "reshape_CPU": {
+      "devices": [
+        "CPU"
+      ],
+      "ids": [
+        [
+          [
+            2,
+            4,
+            8,
+            10,
+            14
+          ]
+        ]
+      ],
+      "values": [
+        [
+          7.0,
+          7.0,
+          7.0,
+          7.0,
+          7.0
+        ]
+      ],
+      "checks": {
+        "structure": false,
+        "membership": false,
+        "values": false,
+        "stable": false,
+        "returned_sorted": false,
+        "source_sorted": false,
+        "complete": false
+      }
+    },
+    "reshape_NPU": {
+      "devices": [
+        "NPU"
+      ],
+      "ids": [
+        [
+          [
+            2,
+            4,
+            64,
+            68,
+            124
+          ]
+        ]
+      ],
+      "values": [
+        [
+          7.0,
+          7.0,
+          7.0,
+          7.0,
+          7.0
+        ]
+      ],
+      "checks": {
+        "structure": false,
+        "membership": false,
+        "values": false,
+        "stable": false,
+        "returned_sorted": false,
+        "source_sorted": false,
+        "complete": false
+      },
+      "NPU_COMPILER_VERSION": "524289",
+      "NPU_COMPILER_TYPE": "CompilerType.PLUGIN",
+      "LOADED_FROM_CACHE": "False"
+    },
+    "combined_CPU": {
+      "devices": [
+        "CPU"
+      ],
+      "ids": [
+        [
+          [
+            2,
+            4,
+            8,
+            10,
+            14
+          ]
+        ]
+      ],
+      "values": [
+        [
+          7.0,
+          7.0,
+          7.0,
+          7.0,
+          7.0
+        ]
+      ],
+      "checks": {
+        "structure": false,
+        "membership": false,
+        "values": false,
+        "stable": false,
+        "returned_sorted": false,
+        "source_sorted": false,
+        "complete": false
+      }
+    },
+    "combined_NPU": {
+      "devices": [
+        "NPU"
+      ],
+      "ids": [
+        [
+          [
+            2,
+            4,
+            64,
+            68,
+            124
+          ]
+        ]
+      ],
+      "values": [
+        [
+          7.0,
+          7.0,
+          7.0,
+          7.0,
+          7.0
+        ]
+      ],
+      "checks": {
+        "structure": false,
+        "membership": false,
+        "values": false,
+        "stable": false,
+        "returned_sorted": false,
+        "source_sorted": false,
+        "complete": false
+      },
+      "NPU_COMPILER_VERSION": "524289",
+      "NPU_COMPILER_TYPE": "CompilerType.PLUGIN",
+      "LOADED_FROM_CACHE": "False"
+    },
+    "int32_CPU": {
+      "devices": [
+        "CPU"
+      ],
+      "ids": [
+        [
+          [
+            2,
+            4,
+            8,
+            10,
+            14
+          ]
+        ]
+      ],
+      "values": [
+        [
+          50944,
+          50944,
+          50944,
+          50944,
+          50944
+        ]
+      ],
+      "checks": {
+        "structure": false,
+        "membership": false,
+        "values": false,
+        "stable": false,
+        "returned_sorted": false,
+        "source_sorted": false,
+        "complete": false
+      }
+    },
+    "int32_NPU": {
+      "devices": [
+        "NPU"
+      ],
+      "ids": [
+        [
+          [
+            2,
+            4,
+            64,
+            68,
+            124
+          ]
+        ]
+      ],
+      "values": [
+        [
+          50944,
+          50944,
+          50944,
+          50944,
+          50944
+        ]
+      ],
+      "checks": {
+        "structure": false,
+        "membership": false,
+        "values": false,
+        "stable": false,
+        "returned_sorted": false,
+        "source_sorted": false,
+        "complete": false
+      },
+      "NPU_COMPILER_VERSION": "524289",
+      "NPU_COMPILER_TYPE": "CompilerType.PLUGIN",
+      "LOADED_FROM_CACHE": "False"
+    }
+  },
+  "after_compile": {
+    ".venv-phase14-2026.2.1/Lib/site-packages/openvino/_pyopenvino.cp311-win_amd64.pyd": "a2e58decc02bf3304f42efefd87e911fb9aae5baeb0ec0d02f290a4c3f95b288",
+    ".venv-phase14-2026.2.1/Lib/site-packages/openvino/libs/openvino.dll": "7a1f9291900ed976dc72d2deed22d6bd3a2abe90ca567f25d645ae82ec1b2195",
+    ".venv-phase14-2026.2.1/Lib/site-packages/openvino/libs/openvino_auto_batch_plugin.dll": "4f56101c48a520c763a15b63e4981710d3bc00dd14883b308fa5d7a78fc8e69f",
+    ".venv-phase14-2026.2.1/Lib/site-packages/openvino/libs/openvino_auto_plugin.dll": "7ee9413c14dc74fb6a72c680a4313a14e8921047d36b4851c7e31067243159a4",
+    ".venv-phase14-2026.2.1/Lib/site-packages/openvino/libs/openvino_hetero_plugin.dll": "6614f40d283ce983b4d130f3eeabb2d0edf258a8ab6c3f2e71e87825b249b95f",
+    ".venv-phase14-2026.2.1/Lib/site-packages/openvino/libs/openvino_intel_cpu_plugin.dll": "bc8a37aea5228c89d6a2e2f0df9ec53547954534332a8f193b4586d7ef738066",
+    ".venv-phase14-2026.2.1/Lib/site-packages/openvino/libs/openvino_intel_gpu_plugin.dll": "d70336a6e40717e835d07bb4802cabd470819b8552d1e4538635fa37746dc34c",
+    ".venv-phase14-2026.2.1/Lib/site-packages/openvino/libs/openvino_intel_npu_compiler.dll": "37fe83643c83aaac67e0c3610c390feb1d5b40be07732d6938448b0824fa5d8c",
+    ".venv-phase14-2026.2.1/Lib/site-packages/openvino/libs/openvino_intel_npu_compiler_loader.dll": "23ffde3fffaabfd269bd479b7e3c3d6dc50a5ae7a6b81161335ca2097b1c16ef",
+    ".venv-phase14-2026.2.1/Lib/site-packages/openvino/libs/openvino_intel_npu_plugin.dll": "779565d7d4b12d4a42e005903cedd4cedd8945181e7e317ca1a26fb424dc78c9",
+    "C:/Windows/System32/DriverStore/FileRepository/npu.inf_amd64_597e96d1fdad31a4/npu_level_zero_umd.dll": "6a3ce11595a942e1e9bafc5b693a22ed304ea2451546607c11314b14f0755699",
+    "C:/Windows/System32/DriverStore/FileRepository/npu.inf_amd64_597e96d1fdad31a4/openvino_intel_npu_compiler_loader.dll": "8df6d149c80841d6eaeb78acb526530823992f1fd7916451da40f480b9cb5162"
+  },
+  "end": "2026-12-19T13:24:30.556676+00:00"
+}
