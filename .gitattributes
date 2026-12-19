@@ -7,3 +7,8 @@
 /src/cats_npu/dyadic_guard.py text eol=lf
 /tests/test_precision_topk.py text eol=lf
 /results/phase12/** -text whitespace=cr-at-eol
+
+/docs/PHASE14_*.md text eol=lf
+/scripts/*phase14* text eol=lf
+/tests/test_phase14*.py text eol=lf
+/results/phase14/** -text

@@ -12,3 +12,6 @@ data/extracted/
 *.npy
 *.npz
 !tests/data/*.npz
+
+/.venv-phase14-*/
+/.cache-phase14/
