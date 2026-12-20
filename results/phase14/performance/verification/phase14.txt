@@ -1,0 +1,19 @@
+..............F                                                          [100%]
+================================== FAILURES ===================================
+________________________ test_interruption_sensitivity ________________________
+
+    def test_interruption_sensitivity():
+        plan = {"bootstrap": 50000, "seed": 141414}
+        x = np.log(np.array([1.25] * 4 + [3] + [1.25] * 7))
+        full, sensitivity = contrasts(plan, {("A", "int32/fp32"): x, ("B", "int32/fp32"): None})
+        check_stats(x.tolist(), full[0], plan)
+        assert not full[1]["eligible"] and full[1]["ratio"] is None
+        assert [r["sessions"] for r in sensitivity[:4]] == [12, 11, 5, 7]
+>       assert all(r["ratio"] == pytest.approx(1.25) for r in sensitivity[1:4])
+E       assert False
+E        +  where False = all(<generator object test_interruption_sensitivity.<locals>.<genexpr> at 0x00000141C635C3C0>)
+
+tests\test_phase14_resume.py:58: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_phase14_resume.py::test_interruption_sensitivity - assert F...
+1 failed, 14 passed in 7.07s

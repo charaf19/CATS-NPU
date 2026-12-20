@@ -1,0 +1,36 @@
+{
+  "checkpoint_manifest": "results/phase14/artifact_manifest.json",
+  "cumulative_manifest": "results/phase14/completion_manifest.json",
+  "cwd": "repository root",
+  "interpreter": ".venv-phase14-2026.4.1/Scripts/python.exe",
+  "environment": {
+    "PYTHONPATH": "src",
+    "PYTHONNOUSERSITE": "1",
+    "PYTHONDONTWRITEBYTECODE": "1"
+  },
+  "offline": [
+    "python -m scripts.phase14_complete verify",
+    "python -m scripts.phase14_crosscheck",
+    "python -m scripts.phase14_complete analyze .cache-phase14/new_analysis"
+  ],
+  "commands": {
+    "recheck.txt": "python -m pytest -p no:cacheprovider -q tests/test_phase14.py tests/test_phase14_resume.py",
+    "legacy_suite.txt": ".venv/Scripts/python.exe -B -m pytest -q -p no:cacheprovider --ignore=tests/test_phase14.py --ignore=tests/test_phase14_resume.py",
+    "physical_npu.txt": "CATS_NPU_RUN_NPU_TESTS=1, python -m pytest -p no:cacheprovider -q tests/test_openvino_optional.py",
+    "bitonic_diagnostic.txt": "CATS_NPU_RUN_NPU_TESTS=1, same module with --runxfail --tb=short -k 'npu_driver_bitonic or npu_bitonic_preserves'"
+  },
+  "historical_tests_unchanged": true,
+  "default_passed": 234,
+  "default_skipped": 3,
+  "physical_opt_in": {
+    "passed": 10,
+    "expected_failure": "PLUGIN bitonic subnormal value association",
+    "strict_unexpected_pass": "DRIVER bitonic returned expected IDs and values",
+    "exit_code": 1
+  },
+  "debugging": [
+    "First offline replay counted session_query_medians files as session directories. The corrected inventory matches actual directories against the 36 scheduled paths.",
+    "Initial new test in phase14.txt expected block 5 to be excluded from the pre-pause subset. Corrected the fixture expectation to include it. Final test output in recheck.txt."
+  ],
+  "notes": "All previous files remain checkpoint-bound. Original verification and latency entry points target the pre-resumption assumptions. Use the offline commands above for the completed run. No fabricated 05-2026.3.1 exit record."
+}

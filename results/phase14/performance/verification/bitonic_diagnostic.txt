@@ -1,0 +1,12 @@
+F.                                                                       [100%]
+================================== FAILURES ===================================
+_________ test_npu_bitonic_preserves_fp16_subnormal_score_index_pairs _________
+tests\test_openvino_optional.py:121: in test_npu_bitonic_preserves_fp16_subnormal_score_index_pairs
+    values, indices = backend.select_rows(row, 11)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src\cats_npu\backends.py:284: in select_rows
+    raise RuntimeError("Device Top-K scores disagree with values at its returned indices")
+E   RuntimeError: Device Top-K scores disagree with values at its returned indices
+=========================== short test summary info ===========================
+FAILED tests/test_openvino_optional.py::test_npu_bitonic_preserves_fp16_subnormal_score_index_pairs
+1 failed, 1 passed, 10 deselected in 1.97s

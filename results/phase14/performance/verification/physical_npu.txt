@@ -1,0 +1,8 @@
+..........xF                                                             [100%]
+================================== FAILURES ===================================
+________________ test_npu_driver_bitonic_returns_exact_indices ________________
+[XPASS(strict)] NPU DRIVER bitonic returns repeated incorrect indices
+=========================== short test summary info ===========================
+XFAIL tests/test_openvino_optional.py::test_npu_bitonic_preserves_fp16_subnormal_score_index_pairs - NPU PLUGIN changes a selected FP16 subnormal; strict validation rejects it
+FAILED tests/test_openvino_optional.py::test_npu_driver_bitonic_returns_exact_indices
+1 failed, 10 passed, 1 xfailed in 4.10s
