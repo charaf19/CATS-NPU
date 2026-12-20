@@ -1,0 +1,98 @@
+{
+  "utc": "2026-12-20T11:50:47.141090+00:00",
+  "checkpoint": "f77c412963426a10844875313b9dc0087152c872",
+  "manifest_sha256": "6dadab19e64230f5572cc3f4d6eef454fd314f66ab0c7a6d069144b921e36041",
+  "reason": "User paused the scheduler after five triplets on 19 December, then requested resumption on 20 December. The break can introduce session drift.",
+  "affected": "Boundary between triplets 5 and 6 and the missing launcher status of 05-2026.3.1.",
+  "collection": "No replacement runs. Validate the checkpoint and run the unstarted suffix with the unchanged frozen per-session entry point, environments, idle period, timing and method order.",
+  "remaining": [
+    [
+      6,
+      "2026.2.1"
+    ],
+    [
+      6,
+      "2026.3.1"
+    ],
+    [
+      6,
+      "2026.4.1"
+    ],
+    [
+      7,
+      "2026.4.1"
+    ],
+    [
+      7,
+      "2026.3.1"
+    ],
+    [
+      7,
+      "2026.2.1"
+    ],
+    [
+      8,
+      "2026.4.1"
+    ],
+    [
+      8,
+      "2026.2.1"
+    ],
+    [
+      8,
+      "2026.3.1"
+    ],
+    [
+      9,
+      "2026.3.1"
+    ],
+    [
+      9,
+      "2026.4.1"
+    ],
+    [
+      9,
+      "2026.2.1"
+    ],
+    [
+      10,
+      "2026.3.1"
+    ],
+    [
+      10,
+      "2026.2.1"
+    ],
+    [
+      10,
+      "2026.4.1"
+    ],
+    [
+      11,
+      "2026.2.1"
+    ],
+    [
+      11,
+      "2026.4.1"
+    ],
+    [
+      11,
+      "2026.3.1"
+    ],
+    [
+      12,
+      "2026.2.1"
+    ],
+    [
+      12,
+      "2026.3.1"
+    ],
+    [
+      12,
+      "2026.4.1"
+    ]
+  ],
+  "resume_sha256": "2c11a7bd2b57db610a12816cb02686610a6b3e7d27d6555520e408ff9baa6535",
+  "analysis": "Keep original analysis source. Separate analysis uses original stats and eligibility rules. Include 05-2026.3.1 only with verified checkpoint hashes, complete saved rows, placement, balance, power and end record. Its external exit status remains unknown. Require success logs everywhere else. No fabricated logs.",
+  "sensitivity": "Report primary ratios and triplet interactions for all 12, excluding triplet 5, first five and last seven separately. Interpret as a split collection on one machine. No adaptive extension.",
+  "seal": "Keep original manifest and freeze unchanged. Seal a new cumulative inventory for completion."
+}
